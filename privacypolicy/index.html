@@ -42,7 +42,7 @@
 <body>
 <main>
   <h1>PalmVani</h1>
-  <p class="meta">Privacy Policy · गोपनीयता नीति · Last updated 17 November 2026</p>
+  <p class="meta">Privacy Policy · गोपनीयता नीति · Last updated 4 December 2026</p>
 
   <div class="switch" role="group" aria-label="Language">
     <button type="button" data-show="en" aria-pressed="true">English</button>
@@ -55,10 +55,10 @@
 
     <div class="card promise">
       <ul>
-        <li><strong>No account, no sign-up.</strong> We never ask for your email or phone number.</li>
+        <li><strong>No account needed.</strong> Readings, the rashifal and matches work without signing up. Only if you buy gems do you sign in with Google, so your gems are safe on a new phone. We never ask for your phone number.</li>
         <li><strong>Your palm photo is never stored</strong>, not on your phone and not on our servers. It is read once and deleted.</li>
         <li><strong>Your name stays on your phone.</strong> It is never sent to us.</li>
-        <li><strong>We do not sell your data.</strong> The app is paid for by ads.</li>
+        <li><strong>We do not sell your data.</strong> The app is paid for by ads and, if you choose, gem packs.</li>
       </ul>
     </div>
 
@@ -76,6 +76,12 @@
     <p>To stop scripts from using up the free readings, the app also asks Google Play, about once every five days, to confirm that it is the real PalmVani installed from Google Play on a genuine Android phone (Google Play Integrity). Our server keeps Google's result and when it was checked, with your anonymous ID. It contains no name, email, phone number or photos, and it is deleted along with your anonymous ID.</p>
     <p>To stop abuse, such as one person or script using up the free readings through many fresh installs, our server may also keep the IP address a request comes from and an ID for your phone that Android gives only to PalmVani (the Android ID, not the advertising ID). We store both in a scrambled (hashed) form and use them only to spot and stop abuse: an IP address or phone that is clearly abusing the app can be blocked from readings for a time. They are never used for ads, never sold and never linked to your advertising ID. We delete them after 30 days unless a block is in place. If you think you were blocked by mistake, email us at the address below.</p>
 
+    <h2>Gems, purchases and Google sign-in</h2>
+    <p>After your first free couple palm match, a match uses gems. You can get gems by watching a short ad or by buying a gem pack through Google Play. Google Play handles the payment: we never see your card, UPI or bank details.</p>
+    <p>Before your first purchase, the app asks you to sign in with Google, so your gems are kept with your Google account and are not lost on a new phone. When you sign in, Google shares your email address, name and profile picture with us, and our server keeps them with your account, along with Google's ID for your account. We use the email address only to show you which account holds your gems and to find your account if you write to us. We do not use your name or picture, we do not send you marketing, and we do not share any of this. Readings, the rashifal and the rashi and name matches never need a sign-in.</p>
+    <p>When you sign in, your gems and free match move to your account and the anonymous ID the app used before is deleted, along with what was kept with it. From then on, whatever this policy says is kept with your anonymous ID is kept with your account instead.</p>
+    <p>For each purchase, our server keeps the gem pack, the Google Play order number, the time, and the purchase token in a scrambled (hashed) form, so that a purchase is counted once and a refund takes its gems back. It also keeps your gem balance and a list of each change to it (a purchase, an ad reward, a match). When you finish a gems ad, Google AdMob tells our server your account's random ID, so the gems can be added.</p>
+
     <h2>4. Ads (Google AdMob)</h2>
     <p>PalmVani is free because it shows ads from Google AdMob. Ads appear only after your first reading and never block the app. To show ads, measure them and prevent fraud, Google may collect your device's advertising ID, IP address, approximate location from the IP address, and information about your device and how you interact with ads. Where the law requires it (for example in the EEA and the UK), the app asks for your consent first using Google's consent form. You can reset or delete your advertising ID, or opt out of personalised ads, in your phone's Settings → Google → Ads. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps that use its services</a>.</p>
 
@@ -89,18 +95,22 @@
     <div class="scroll">
     <table>
       <tr><th>Service</th><th>What it receives</th><th>Why</th></tr>
-      <tr><td>Supabase (our server, India)</td><td>Anonymous ID; the Play Integrity result; the IP address and Android ID, hashed, to stop abuse; the palm photo only while a reading is written; the words of your readings for 7 days; your thumbs up or down and any note</td><td>Readings, daily limit, abuse prevention, checking reading quality, your feedback</td></tr>
+      <tr><td>Supabase (our server, India)</td><td>Anonymous ID; the Play Integrity result; the IP address and Android ID, hashed, to stop abuse; the palm photo only while a reading is written; the words of your readings for 7 days; your thumbs up or down and any note; if you sign in to buy gems, your Google email address, name, profile picture and account ID, your purchases and your gem balance</td><td>Readings, daily limit, abuse prevention, checking reading quality, your feedback, your gems</td></tr>
+      <tr><td>Google Sign-In</td><td>Your choice of Google account, when you sign in before buying gems</td><td>Keeping your gems with your account</td></tr>
+      <tr><td>Google Play billing</td><td>Your purchase of a gem pack (your payment details stay with Google)</td><td>Selling gem packs, refunds</td></tr>
       <tr><td>Google Gemini API</td><td>The palm photo and your chosen topics, only while a reading is written</td><td>Writing the reading</td></tr>
       <tr><td>Google Play Integrity</td><td>A check of this app and phone, made by Google Play on your phone</td><td>Stopping abuse of the free readings</td></tr>
-      <tr><td>Google AdMob</td><td>Advertising ID, IP address, device information, ad interactions</td><td>Showing and measuring ads</td></tr>
+      <tr><td>Google AdMob</td><td>Advertising ID, IP address, device information, ad interactions; your account's random ID when you watch a gems ad</td><td>Showing and measuring ads, adding gems for an ad</td></tr>
       <tr><td>Firebase Crashlytics and Analytics</td><td>Installation ID, device model, Android version, crash details, app events</td><td>Fixing crashes, improving the app</td></tr>
       <tr><td>Firebase Cloud Messaging</td><td>Push token</td><td>Your daily rashifal notification</td></tr>
     </table>
     </div>
     <p>All data travels encrypted. We never sell or rent data to anyone.</p>
 
-    <h2>8. Deleting your data</h2>
-    <p>Uninstalling PalmVani deletes everything stored on your phone. The "Delete all my data" button in the app's Profile screen also removes your anonymous ID, and everything kept with it, from our server, including the hashed IP address and phone ID unless they are under a block, which stays until it ends. For any other request, email us at the address below and we will reply within 30 days.</p>
+    <h2 id="delete">8. Deleting your data and account</h2>
+    <p>Uninstalling PalmVani deletes everything stored on your phone.</p>
+    <p>To delete your data, and your account if you signed in with Google, from our server: open PalmVani, go to Profile, tap "Delete all my data" and confirm. This removes your anonymous ID or your account, and everything kept with it: your email address, name and picture, your gem balance (unused gems are lost and cannot be restored), your feedback and reading words, and the hashed IP address and phone ID unless they are under a block, which stays until it ends. Records of past purchases and gem changes (the gem pack, the Google Play order number, the time) are kept without your account, because payment and tax rules need them.</p>
+    <p>If you can no longer use the app, email us at the address below with the subject "Delete my PalmVani data" and, if you signed in, the Google email address you used. We will delete your data and reply within 30 days. For any other request, write to the same address.</p>
 
     <h2>9. For entertainment</h2>
     <p>Palm readings and rashifal are for entertainment and reflection. PalmVani never makes predictions about health, illness, death or lifespan, and its readings are not medical, legal or financial advice.</p>
@@ -118,10 +128,10 @@
 
     <div class="card promise">
       <ul>
-        <li><strong>कोई अकाउंट नहीं, कोई साइन-अप नहीं।</strong> हम कभी आपका ईमेल या फ़ोन नंबर नहीं माँगते।</li>
+        <li><strong>अकाउंट की ज़रूरत नहीं।</strong> रीडिंग, राशिफल और मिलान बिना साइन-अप के चलते हैं। सिर्फ़ जेम खरीदने पर आप Google से साइन इन करते हैं, ताकि नए फ़ोन पर भी आपके जेम सुरक्षित रहें। हम कभी आपका फ़ोन नंबर नहीं माँगते।</li>
         <li><strong>आपकी हथेली की फ़ोटो कभी सेव नहीं होती</strong>, न आपके फ़ोन में, न हमारे सर्वर पर। उसे एक बार पढ़कर मिटा दिया जाता है।</li>
         <li><strong>आपका नाम आपके फ़ोन में ही रहता है।</strong> वह हमें कभी नहीं भेजा जाता।</li>
-        <li><strong>हम आपका डेटा नहीं बेचते।</strong> ऐप का ख़र्च विज्ञापनों से चलता है।</li>
+        <li><strong>हम आपका डेटा नहीं बेचते।</strong> ऐप का ख़र्च विज्ञापनों से, और अगर आप चाहें तो जेम पैक से, चलता है।</li>
       </ul>
     </div>
 
@@ -139,6 +149,12 @@
     <p>मुफ़्त रीडिंग को स्क्रिप्ट से खर्च होने से रोकने के लिए, ऐप लगभग हर पाँच दिन में Google Play से यह पुष्टि भी करवाता है कि यह Google Play से इंस्टॉल किया गया असली पामवाणी ऐप है और असली Android फ़ोन पर चल रहा है (Google Play Integrity)। हमारा सर्वर Google का नतीजा और जाँच का समय आपकी बिना नाम की ID के साथ रखता है। इसमें कोई नाम, ईमेल, फ़ोन नंबर या फ़ोटो नहीं होता, और यह आपकी बिना नाम की ID के साथ ही मिट जाता है।</p>
     <p>दुरुपयोग रोकने के लिए, जैसे कोई व्यक्ति या स्क्रिप्ट बार-बार नया इंस्टॉल करके मुफ़्त रीडिंग खत्म कर दे, हमारा सर्वर वह IP पता भी रख सकता है जहाँ से अनुरोध आया, और आपके फ़ोन की वह ID जो Android सिर्फ़ पामवाणी को देता है (Android ID, विज्ञापन ID नहीं)। हम दोनों को बदले हुए (हैश किए हुए) रूप में रखते हैं और इनका इस्तेमाल सिर्फ़ दुरुपयोग पहचानने और रोकने के लिए करते हैं: जो IP पता या फ़ोन साफ़ तौर पर ऐप का दुरुपयोग कर रहा हो, उसे कुछ समय के लिए रीडिंग से रोका जा सकता है। इनका इस्तेमाल कभी विज्ञापनों के लिए नहीं होता, इन्हें कभी बेचा नहीं जाता और इन्हें कभी आपकी विज्ञापन ID से नहीं जोड़ा जाता। अगर कोई रोक लागू न हो, तो हम इन्हें 30 दिन बाद मिटा देते हैं। अगर आपको लगता है कि आपको ग़लती से रोका गया है, तो नीचे दिए पते पर हमें ईमेल करें।</p>
 
+    <h2>जेम, खरीदारी और Google साइन-इन</h2>
+    <p>पहला जोड़ी हथेली मिलान मुफ़्त है, उसके बाद हर मिलान में जेम लगते हैं। जेम आप एक छोटा विज्ञापन देखकर या Google Play से जेम पैक खरीदकर पा सकते हैं। भुगतान Google Play संभालता है: आपके कार्ड, UPI या बैंक की जानकारी हमें कभी नहीं मिलती।</p>
+    <p>पहली खरीदारी से पहले ऐप आपसे Google से साइन इन करने को कहता है, ताकि आपके जेम आपके Google अकाउंट के साथ रहें और नए फ़ोन पर न खोएँ। साइन इन करने पर Google आपका ईमेल पता, नाम और प्रोफ़ाइल फ़ोटो हमारे साथ साझा करता है, और हमारा सर्वर इन्हें, आपके अकाउंट की Google ID के साथ, आपके अकाउंट में रखता है। ईमेल पते का इस्तेमाल हम सिर्फ़ यह दिखाने के लिए करते हैं कि आपके जेम किस अकाउंट में हैं, और अगर आप हमें लिखें तो आपका अकाउंट ढूँढने के लिए। हम आपके नाम या फ़ोटो का इस्तेमाल नहीं करते, आपको मार्केटिंग संदेश नहीं भेजते, और इनमें से कुछ भी किसी से साझा नहीं करते। रीडिंग, राशिफल और राशि व नाम से मिलान के लिए कभी साइन-इन नहीं चाहिए।</p>
+    <p>साइन इन करने पर आपके जेम और मुफ़्त मिलान आपके अकाउंट में आ जाते हैं, और ऐप जो बिना नाम की ID पहले इस्तेमाल कर रहा था, वह उसके साथ रखी हर चीज़ समेत मिटा दी जाती है। उसके बाद, यह नीति जो कुछ आपकी बिना नाम की ID के साथ रखने की बात कहती है, वह आपके अकाउंट के साथ रखा जाता है।</p>
+    <p>हर खरीदारी के लिए हमारा सर्वर जेम पैक, Google Play ऑर्डर नंबर, समय, और खरीदारी का टोकन बदले हुए (हैश किए हुए) रूप में रखता है, ताकि हर खरीदारी एक ही बार गिनी जाए और रिफ़ंड होने पर उसके जेम वापस लिए जा सकें। सर्वर आपका जेम बैलेंस और उसमें हुए हर बदलाव (खरीदारी, विज्ञापन का इनाम, मिलान) की सूची भी रखता है। जब आप जेम वाला विज्ञापन पूरा देखते हैं, तो Google AdMob हमारे सर्वर को आपके अकाउंट की रैंडम ID बताता है, ताकि जेम जोड़े जा सकें।</p>
+
     <h2>4. विज्ञापन (Google AdMob)</h2>
     <p>पामवाणी मुफ़्त है क्योंकि इसमें Google AdMob के विज्ञापन आते हैं। विज्ञापन सिर्फ़ आपकी पहली रीडिंग के बाद दिखते हैं और ऐप को कभी नहीं रोकते। विज्ञापन दिखाने, उन्हें मापने और धोखाधड़ी रोकने के लिए Google आपके डिवाइस की विज्ञापन ID, IP पता, IP से अंदाज़न जगह, और आपके डिवाइस व विज्ञापनों पर आपकी गतिविधि की जानकारी ले सकता है। जहाँ क़ानून ज़रूरी बनाता है (जैसे EEA और UK), वहाँ ऐप पहले Google के सहमति फ़ॉर्म से आपकी अनुमति लेता है। आप अपने फ़ोन की Settings → Google → Ads में विज्ञापन ID रीसेट या डिलीट कर सकते हैं, या पर्सनलाइज़्ड विज्ञापन बंद कर सकते हैं। देखें <a href="https://policies.google.com/technologies/partner-sites?hl=hi">Google उसकी सेवाएँ इस्तेमाल करने वाले ऐप्स के डेटा का कैसे इस्तेमाल करता है</a>।</p>
 
@@ -152,18 +168,22 @@
     <div class="scroll">
     <table>
       <tr><th>सेवा</th><th>उसे क्या मिलता है</th><th>क्यों</th></tr>
-      <tr><td>Supabase (हमारा सर्वर, भारत)</td><td>बिना नाम की ID; Play Integrity का नतीजा; दुरुपयोग रोकने के लिए IP पता और Android ID, हैश किए हुए; हथेली की फ़ोटो सिर्फ़ रीडिंग लिखे जाने तक; आपकी रीडिंग के शब्द 7 दिन तक; आपकी राय और लिखी हुई बात</td><td>रीडिंग, रोज़ की सीमा, दुरुपयोग रोकना, रीडिंग की गुणवत्ता जाँचना, आपकी राय</td></tr>
+      <tr><td>Supabase (हमारा सर्वर, भारत)</td><td>बिना नाम की ID; Play Integrity का नतीजा; दुरुपयोग रोकने के लिए IP पता और Android ID, हैश किए हुए; हथेली की फ़ोटो सिर्फ़ रीडिंग लिखे जाने तक; आपकी रीडिंग के शब्द 7 दिन तक; आपकी राय और लिखी हुई बात; अगर आप जेम खरीदने के लिए साइन इन करते हैं, तो आपका Google ईमेल पता, नाम, प्रोफ़ाइल फ़ोटो और अकाउंट ID, आपकी खरीदारी और आपका जेम बैलेंस</td><td>रीडिंग, रोज़ की सीमा, दुरुपयोग रोकना, रीडिंग की गुणवत्ता जाँचना, आपकी राय, आपके जेम</td></tr>
+      <tr><td>Google साइन-इन</td><td>आपका चुना हुआ Google अकाउंट, जब आप जेम खरीदने से पहले साइन इन करते हैं</td><td>आपके जेम आपके अकाउंट के साथ रखना</td></tr>
+      <tr><td>Google Play बिलिंग</td><td>जेम पैक की आपकी खरीदारी (भुगतान की जानकारी Google के पास ही रहती है)</td><td>जेम पैक बेचना, रिफ़ंड</td></tr>
       <tr><td>Google Gemini API</td><td>हथेली की फ़ोटो और आपके चुने विषय, सिर्फ़ रीडिंग लिखे जाने तक</td><td>रीडिंग लिखना</td></tr>
       <tr><td>Google Play Integrity</td><td>इस ऐप और फ़ोन की जाँच, जो Google Play आपके फ़ोन पर करता है</td><td>मुफ़्त रीडिंग का दुरुपयोग रोकना</td></tr>
-      <tr><td>Google AdMob</td><td>विज्ञापन ID, IP पता, डिवाइस की जानकारी, विज्ञापनों पर गतिविधि</td><td>विज्ञापन दिखाना और मापना</td></tr>
+      <tr><td>Google AdMob</td><td>विज्ञापन ID, IP पता, डिवाइस की जानकारी, विज्ञापनों पर गतिविधि; जेम वाला विज्ञापन देखने पर आपके अकाउंट की रैंडम ID</td><td>विज्ञापन दिखाना और मापना, विज्ञापन के जेम जोड़ना</td></tr>
       <tr><td>Firebase Crashlytics और Analytics</td><td>इंस्टॉलेशन ID, डिवाइस मॉडल, Android वर्ज़न, क्रैश की जानकारी, ऐप इवेंट</td><td>क्रैश ठीक करना, ऐप बेहतर बनाना</td></tr>
       <tr><td>Firebase Cloud Messaging</td><td>पुश टोकन</td><td>आपका रोज़ का राशिफल नोटिफ़िकेशन</td></tr>
     </table>
     </div>
     <p>सारा डेटा एन्क्रिप्टेड होकर जाता है। हम किसी को भी डेटा बेचते या किराए पर नहीं देते।</p>
 
-    <h2>8. अपना डेटा मिटाना</h2>
-    <p>पामवाणी हटाने पर आपके फ़ोन में रखा सब कुछ मिट जाता है। ऐप की प्रोफ़ाइल स्क्रीन का "मेरा सारा डेटा मिटाएँ" बटन हमारे सर्वर से आपकी बिना नाम की ID और उसके साथ रखा सब कुछ भी हटा देता है, हैश किए हुए IP पते और फ़ोन की ID समेत, जब तक उन पर कोई रोक लागू न हो; रोक अपना समय पूरा होने तक बनी रहती है। किसी और अनुरोध के लिए, नीचे दिए पते पर हमें ईमेल करें, हम 30 दिनों में जवाब देंगे।</p>
+    <h2 id="delete-hi">8. अपना डेटा और अकाउंट मिटाना</h2>
+    <p>पामवाणी हटाने पर आपके फ़ोन में रखा सब कुछ मिट जाता है।</p>
+    <p>हमारे सर्वर से अपना डेटा, और अगर आपने Google से साइन इन किया है तो अपना अकाउंट, मिटाने के लिए: पामवाणी खोलें, प्रोफ़ाइल में जाएँ, "मेरा सारा डेटा मिटाएँ" पर टैप करें और पुष्टि करें। इससे आपकी बिना नाम की ID या आपका अकाउंट, और उसके साथ रखा सब कुछ मिट जाता है: आपका ईमेल पता, नाम और फ़ोटो, आपका जेम बैलेंस (बचे हुए जेम खो जाते हैं और वापस नहीं मिलते), आपकी राय और रीडिंग के शब्द, और हैश किए हुए IP पते और फ़ोन की ID, जब तक उन पर कोई रोक लागू न हो; रोक अपना समय पूरा होने तक बनी रहती है। पिछली खरीदारी और जेम में हुए बदलावों का रिकॉर्ड (जेम पैक, Google Play ऑर्डर नंबर, समय) आपके अकाउंट के बिना रखा जाता है, क्योंकि भुगतान और टैक्स के नियमों के लिए यह ज़रूरी है।</p>
+    <p>अगर आप ऐप इस्तेमाल नहीं कर पा रहे हैं, तो नीचे दिए पते पर "Delete my PalmVani data" विषय के साथ ईमेल करें, और अगर आपने साइन इन किया था तो वह Google ईमेल पता भी लिखें। हम 30 दिनों के अंदर आपका डेटा मिटाकर जवाब देंगे। किसी और अनुरोध के लिए भी इसी पते पर लिखें।</p>
 
     <h2>9. मनोरंजन के लिए</h2>
     <p>हस्तरेखा रीडिंग और राशिफल मनोरंजन और सोच-विचार के लिए हैं। पामवाणी स्वास्थ्य, बीमारी, मृत्यु या उम्र के बारे में कभी कोई भविष्यवाणी नहीं करता, और इसकी रीडिंग डॉक्टरी, क़ानूनी या आर्थिक सलाह नहीं है।</p>
