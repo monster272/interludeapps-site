@@ -42,7 +42,7 @@
 <body>
 <main>
   <h1>PalmVani</h1>
-  <p class="meta">Privacy Policy · गोपनीयता नीति · Last updated 4 December 2026</p>
+  <p class="meta">Privacy Policy · गोपनीयता नीति · Last updated 13 December 2026</p>
 
   <div class="switch" role="group" aria-label="Language">
     <button type="button" data-show="en" aria-pressed="true">English</button>
@@ -63,7 +63,8 @@
     </div>
 
     <h2>1. What stays on your phone</h2>
-    <p>Your name, rashi, the topics you want readings about, your relationship status (if you give it), your app language and your rashifal reminder time. These are saved only in the app's private storage on your phone so the app can personalise your readings. Uninstalling the app removes them.</p>
+    <p>Your name, rashi, the topics you want readings about, your relationship status (if you give it), your birth date and time (only if you use them to find your moon rashi), the names and rashis of the partner and family you add (with their birth date and time, if you used them to find their rashi), your app language and your rashifal reminder time. These are saved only in the app's private storage on your phone so the app can personalise your readings; your app language and reminder time are also used to deliver the daily notification (section 6). Uninstalling the app removes them.</p>
+    <p>For gun milan (kundli matching), the birth dates, times and places you type for the two of you are worked out on your phone and kept only while the app is open. They are never saved, and never sent to us or to anyone else.</p>
 
     <h2>2. Your palm photo</h2>
     <p>When you scan your palm or pick a photo, it is shrunk on your phone and sent over an encrypted connection (HTTPS) to our server (Supabase, hosted in Mumbai, India). The server passes it to Google's Gemini API to write your reading, then discards it. We do not save the photo anywhere, and we never use it to identify you. We use Gemini on Google's paid service, under terms that do not allow Google to use it to improve its products. The camera opens only when you tap to open it.</p>
@@ -89,7 +90,7 @@
     <p>We use Google Firebase Crashlytics to receive reports when the app crashes (device model, Android version, and technical details of the crash) and Firebase Analytics to count how people use the app, such as how many people finish onboarding. These carry a random app-installation ID. They never include your name, your photos or your readings, and Analytics does not collect your advertising ID.</p>
 
     <h2>6. Notifications</h2>
-    <p>If you choose a rashifal reminder time and allow notifications, the app shows one notification a day. To deliver it, Firebase Cloud Messaging gives your phone a random push token. You can turn notifications off at any time in the app or in Android settings.</p>
+    <p>If you choose a rashifal reminder time and allow notifications, the app shows one notification a day. To deliver it, Firebase Cloud Messaging gives your phone a random push token, and the app signs that token up to a Firebase Cloud Messaging topic named after your app language and reminder time (for example, Hindi at 7:00 AM). Our server sends each topic the day's headlines for all 12 rashis, and your phone picks yours: your name and rashi are never sent, and our server keeps nothing about you for this. Turning the reminder off takes your phone out of the topic. You can turn notifications off at any time in the app or in Android settings.</p>
 
     <h2>7. Who receives data</h2>
     <div class="scroll">
@@ -102,7 +103,7 @@
       <tr><td>Google Play Integrity</td><td>A check of this app and phone, made by Google Play on your phone</td><td>Stopping abuse of the free readings</td></tr>
       <tr><td>Google AdMob</td><td>Advertising ID, IP address, device information, ad interactions; your account's random ID when you watch a gems ad</td><td>Showing and measuring ads, adding gems for an ad</td></tr>
       <tr><td>Firebase Crashlytics and Analytics</td><td>Installation ID, device model, Android version, crash details, app events</td><td>Fixing crashes, improving the app</td></tr>
-      <tr><td>Firebase Cloud Messaging</td><td>Push token</td><td>Your daily rashifal notification</td></tr>
+      <tr><td>Firebase Cloud Messaging</td><td>Push token; your app language and reminder time, as a topic</td><td>Your daily rashifal notification</td></tr>
     </table>
     </div>
     <p>All data travels encrypted. We never sell or rent data to anyone.</p>
@@ -136,7 +137,8 @@
     </div>
 
     <h2>1. जो आपके फ़ोन में ही रहता है</h2>
-    <p>आपका नाम, राशि, जिन विषयों पर आप रीडिंग चाहते हैं, आपका रिश्ता (अगर आप बताएँ), ऐप की भाषा और राशिफल याद दिलाने का समय। ये सिर्फ़ आपके फ़ोन में ऐप की निजी स्टोरेज में रहते हैं, ताकि रीडिंग आपके हिसाब से हो। ऐप हटाने पर ये भी मिट जाते हैं।</p>
+    <p>आपका नाम, राशि, जिन विषयों पर आप रीडिंग चाहते हैं, आपका रिश्ता (अगर आप बताएँ), आपकी जन्म तिथि और समय (सिर्फ़ तब, जब आप उनसे अपनी चंद्र राशि निकालें), आपके जोड़े हुए पार्टनर और परिवार के नाम और राशि (और उनकी जन्म तिथि और समय, अगर उनसे राशि निकाली हो), ऐप की भाषा और राशिफल याद दिलाने का समय। ये सिर्फ़ आपके फ़ोन में ऐप की निजी स्टोरेज में रहते हैं, ताकि रीडिंग आपके हिसाब से हो; ऐप की भाषा और याद दिलाने का समय रोज़ का नोटिफ़िकेशन भेजने में भी काम आते हैं (भाग 6)। ऐप हटाने पर ये भी मिट जाते हैं।</p>
+    <p>गुण मिलान (कुंडली मिलान) के लिए आप दोनों की जो जन्म तिथि, समय और स्थान भरते हैं, उनका हिसाब आपके फ़ोन पर ही होता है, और वे सिर्फ़ तब तक रहते हैं जब तक ऐप खुला है। वे न कहीं सहेजे जाते हैं, न हमें या किसी और को भेजे जाते हैं।</p>
 
     <h2>2. आपकी हथेली की फ़ोटो</h2>
     <p>जब आप हथेली स्कैन करते हैं या फ़ोटो चुनते हैं, तो वह आपके फ़ोन में छोटी की जाती है और सुरक्षित (HTTPS) कनेक्शन से हमारे सर्वर (Supabase, मुंबई, भारत) पर जाती है। सर्वर उसे आपकी रीडिंग लिखने के लिए Google के Gemini API को भेजता है और फिर उसे हटा देता है। हम फ़ोटो कहीं सेव नहीं करते और उससे आपकी पहचान कभी नहीं करते। हम Gemini की Google की पेड सेवा इस्तेमाल करते हैं, जिसकी शर्तों के तहत Google इसे अपने प्रोडक्ट सुधारने में इस्तेमाल नहीं कर सकता। कैमरा तभी खुलता है जब आप उसे खोलने के लिए टैप करें।</p>
@@ -162,7 +164,7 @@
     <p>ऐप क्रैश होने पर रिपोर्ट पाने के लिए हम Google Firebase Crashlytics इस्तेमाल करते हैं (डिवाइस मॉडल, Android वर्ज़न और क्रैश की तकनीकी जानकारी), और यह गिनने के लिए Firebase Analytics कि लोग ऐप कैसे इस्तेमाल करते हैं, जैसे कितने लोग शुरुआती सेटअप पूरा करते हैं। इनमें एक रैंडम ऐप-इंस्टॉलेशन ID होती है। इनमें आपका नाम, फ़ोटो या रीडिंग कभी नहीं होती, और Analytics आपकी विज्ञापन ID नहीं लेता।</p>
 
     <h2>6. नोटिफ़िकेशन</h2>
-    <p>अगर आप राशिफल का समय चुनते हैं और नोटिफ़िकेशन की अनुमति देते हैं, तो ऐप दिन में एक नोटिफ़िकेशन दिखाता है। इसके लिए Firebase Cloud Messaging आपके फ़ोन को एक रैंडम पुश टोकन देता है। आप नोटिफ़िकेशन कभी भी ऐप में या Android सेटिंग्स में बंद कर सकते हैं।</p>
+    <p>अगर आप राशिफल का समय चुनते हैं और नोटिफ़िकेशन की अनुमति देते हैं, तो ऐप दिन में एक नोटिफ़िकेशन दिखाता है। इसके लिए Firebase Cloud Messaging आपके फ़ोन को एक रैंडम पुश टोकन देता है, और ऐप उस टोकन को आपकी ऐप की भाषा और याद दिलाने के समय वाले एक Firebase Cloud Messaging टॉपिक से जोड़ता है (जैसे, हिंदी में सुबह 7 बजे)। हमारा सर्वर हर टॉपिक पर सभी 12 राशियों की आज की हेडलाइन भेजता है, और आपका फ़ोन आपकी राशि वाली चुनता है: आपका नाम और राशि कभी नहीं भेजे जाते, और इसके लिए हमारा सर्वर आपके बारे में कुछ नहीं रखता। रिमाइंडर बंद करने पर आपका फ़ोन टॉपिक से हट जाता है। आप नोटिफ़िकेशन कभी भी ऐप में या Android सेटिंग्स में बंद कर सकते हैं।</p>
 
     <h2>7. डेटा किसे मिलता है</h2>
     <div class="scroll">
@@ -175,7 +177,7 @@
       <tr><td>Google Play Integrity</td><td>इस ऐप और फ़ोन की जाँच, जो Google Play आपके फ़ोन पर करता है</td><td>मुफ़्त रीडिंग का दुरुपयोग रोकना</td></tr>
       <tr><td>Google AdMob</td><td>विज्ञापन ID, IP पता, डिवाइस की जानकारी, विज्ञापनों पर गतिविधि; जेम वाला विज्ञापन देखने पर आपके अकाउंट की रैंडम ID</td><td>विज्ञापन दिखाना और मापना, विज्ञापन के जेम जोड़ना</td></tr>
       <tr><td>Firebase Crashlytics और Analytics</td><td>इंस्टॉलेशन ID, डिवाइस मॉडल, Android वर्ज़न, क्रैश की जानकारी, ऐप इवेंट</td><td>क्रैश ठीक करना, ऐप बेहतर बनाना</td></tr>
-      <tr><td>Firebase Cloud Messaging</td><td>पुश टोकन</td><td>आपका रोज़ का राशिफल नोटिफ़िकेशन</td></tr>
+      <tr><td>Firebase Cloud Messaging</td><td>पुश टोकन; टॉपिक के रूप में आपकी ऐप की भाषा और याद दिलाने का समय</td><td>आपका रोज़ का राशिफल नोटिफ़िकेशन</td></tr>
     </table>
     </div>
     <p>सारा डेटा एन्क्रिप्टेड होकर जाता है। हम किसी को भी डेटा बेचते या किराए पर नहीं देते।</p>
