@@ -42,7 +42,7 @@
 <body>
 <main>
   <h1>PalmVani</h1>
-  <p class="meta">Privacy Policy · गोपनीयता नीति · Last updated 13 December 2026</p>
+  <p class="meta">Privacy Policy · गोपनीयता नीति · Last updated 16 December 2026</p>
 
   <div class="switch" role="group" aria-label="Language">
     <button type="button" data-show="en" aria-pressed="true">English</button>
@@ -51,24 +51,31 @@
 
   <!-- ===================== ENGLISH ===================== -->
   <section data-lang="en" lang="en" class="on">
-    <p>PalmVani is a free Android app for palm reading, daily rashifal and couple palm matching, made by Interlude Apps ("we"). This policy explains what data the app uses and why. The short version:</p>
+    <p>PalmVani is a free Android app for palm reading, daily rashifal, couple palm matching and an optional paid year report (My 2027), made by Interlude Apps ("we"). This policy explains what data the app uses and why. The short version:</p>
 
     <div class="card promise">
       <ul>
-        <li><strong>No account needed.</strong> Readings, the rashifal and matches work without signing up. Only if you buy gems do you sign in with Google, so your gems are safe on a new phone. We never ask for your phone number.</li>
+        <li><strong>No account needed.</strong> Readings, the rashifal and matches work without signing up. Only if you buy gems or a My 2027 report do you sign in with Google, so what you bought is safe on a new phone. We never ask for your phone number.</li>
         <li><strong>Your palm photo is never stored</strong>, not on your phone and not on our servers. It is read once and deleted.</li>
-        <li><strong>Your name stays on your phone.</strong> It is never sent to us.</li>
-        <li><strong>We do not sell your data.</strong> The app is paid for by ads and, if you choose, gem packs.</li>
+        <li><strong>The name and birth details you type stay on your phone.</strong> They are never sent to us. For a My 2027 report, only the birth chart made from them is.</li>
+        <li><strong>We do not sell your data.</strong> The app is paid for by ads and, if you choose, gem packs and My 2027 reports.</li>
       </ul>
     </div>
 
     <h2>1. What stays on your phone</h2>
-    <p>Your name, rashi, the topics you want readings about, your relationship status (if you give it), your birth date and time (only if you use them to find your moon rashi), the names and rashis of the partner and family you add (with their birth date and time, if you used them to find their rashi), your app language and your rashifal reminder time. These are saved only in the app's private storage on your phone so the app can personalise your readings; your app language and reminder time are also used to deliver the daily notification (section 6). Uninstalling the app removes them.</p>
+    <p>Your name, rashi, the topics you want readings about, your relationship status (if you give it), your birth date and time (only if you use them to find your moon rashi), the names and rashis of the partner and family you add (with their birth date and time, if you used them to find their rashi), your app language and your rashifal reminder time. These are saved only in the app's private storage on your phone so the app can personalise your readings; your app language and reminder time are also used to deliver the daily notification (section 6). Uninstalling the app removes them. If backup is turned on in your phone, Android may also keep a copy of them in your own Google account, so they come back on a new phone; we cannot see that copy.</p>
     <p>For gun milan (kundli matching), the birth dates, times and places you type for the two of you are worked out on your phone and kept only while the app is open. They are never saved, and never sent to us or to anyone else.</p>
+    <p>For a My 2027 report, the name and the birth date, time and place you type also stay on your phone. If you buy the report they are saved with it in the app's private storage, so it can show whose it is, and they are left out of Android's Google backup. A PDF you save or share shows them, so choose who you send it to.</p>
 
     <h2>2. Your palm photo</h2>
     <p>When you scan your palm or pick a photo, it is shrunk on your phone and sent over an encrypted connection (HTTPS) to our server (Supabase, hosted in Mumbai, India). The server passes it to Google's Gemini API to write your reading, then discards it. We do not save the photo anywhere, and we never use it to identify you. We use Gemini on Google's paid service, under terms that do not allow Google to use it to improve its products. The camera opens only when you tap to open it.</p>
     <p>The words of your reading (not the photo) are kept on our server for 7 days, with your anonymous ID, so we can check that readings are good and follow our rules, and so a "not good" vote can be read next to the reading it was about. They are then deleted. Your name is never part of them.</p>
+
+    <h2>Your My 2027 report</h2>
+    <p>My 2027 is a personal report for the year, with a free first part and a whole report you can buy. Your phone works out the birth chart from the birth details you type. Only the chart is sent to our server: the signs and houses of the planets, the nakshatra, the months your dashas start and end, and how the planets of 2027 fall in it. The chart does not contain the name or the birth date, time or place. But someone who knows astrology could work out from it roughly when the person was born, so we treat it as personal data.</p>
+    <p>Our server sends details of the chart to Google's Gemini API to write the words of the report, without your ID. As with your palm photo, this is Google's paid service, under terms that do not allow Google to use it to improve its products.</p>
+    <p>The chart and the words of the report, the free part too, are kept on our server with your anonymous ID or your account until you delete your data (section 8). This is how a report you bought opens again, in Hindi or English and on a new phone. We do not use the chart for ads, and we do not share it with anyone else.</p>
+    <p>If you make a report for someone else, please ask them first.</p>
 
     <h2>Your feedback</h2>
     <p>After a reading or the day's rashifal, the app asks how it was. If you tap thumbs up or down, and if you choose to write a short note, these are sent to our server with your anonymous ID, the app's language and version, so we can make the app better. Please do not write your name or contact details in a note. Feedback is deleted along with your anonymous ID.</p>
@@ -79,15 +86,16 @@
 
     <h2>Gems, purchases and Google sign-in</h2>
     <p>After your first free couple palm match, a match uses gems. You can get gems by watching a short ad or by buying a gem pack through Google Play. Google Play handles the payment: we never see your card, UPI or bank details.</p>
-    <p>Before your first purchase, the app asks you to sign in with Google, so your gems are kept with your Google account and are not lost on a new phone. When you sign in, Google shares your email address, name and profile picture with us, and our server keeps them with your account, along with Google's ID for your account. We use the email address only to show you which account holds your gems and to find your account if you write to us. We do not use your name or picture, we do not send you marketing, and we do not share any of this. Readings, the rashifal and the rashi and name matches never need a sign-in.</p>
-    <p>When you sign in, your gems and free match move to your account and the anonymous ID the app used before is deleted, along with what was kept with it. From then on, whatever this policy says is kept with your anonymous ID is kept with your account instead.</p>
-    <p>For each purchase, our server keeps the gem pack, the Google Play order number, the time, and the purchase token in a scrambled (hashed) form, so that a purchase is counted once and a refund takes its gems back. It also keeps your gem balance and a list of each change to it (a purchase, an ad reward, a match). When you finish a gems ad, Google AdMob tells our server your account's random ID, so the gems can be added.</p>
+    <p>The whole My 2027 report is also bought through Google Play, once for each birth chart. It does not use gems.</p>
+    <p>Before your first purchase, the app asks you to sign in with Google, so your gems and reports are kept with your Google account and are not lost on a new phone. When you sign in, Google shares your email address, name and profile picture with us, and our server keeps them with your account, along with Google's ID for your account. We use the email address only to show you which account holds your gems and reports and to find your account if you write to us. We do not use your name or picture, we do not send you marketing, and we do not share any of this. Readings, the rashifal and the rashi and name matches never need a sign-in.</p>
+    <p>When you sign in, your gems, free match and My 2027 reports move to your account and the anonymous ID the app used before is deleted, along with anything else that was kept with it. From then on, whatever this policy says is kept with your anonymous ID is kept with your account instead.</p>
+    <p>For each purchase, our server keeps what you bought (the gem pack or the report), the Google Play order number, the time, and the purchase token in a scrambled (hashed) form, so that a purchase is counted once and a refund takes its gems back or closes the report. Google Play is given the random ID of your account, and of the report, with the purchase, so a payment can only open what it was made for. It also keeps your gem balance and a list of each change to it (a purchase, an ad reward, a match). When you finish a gems ad, Google AdMob tells our server your account's random ID, so the gems can be added.</p>
 
     <h2>4. Ads (Google AdMob)</h2>
     <p>PalmVani is free because it shows ads from Google AdMob. Ads appear only after your first reading and never block the app. To show ads, measure them and prevent fraud, Google may collect your device's advertising ID, IP address, approximate location from the IP address, and information about your device and how you interact with ads. Where the law requires it (for example in the EEA and the UK), the app asks for your consent first using Google's consent form. You can reset or delete your advertising ID, or opt out of personalised ads, in your phone's Settings → Google → Ads. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps that use its services</a>.</p>
 
     <h2>5. Crash reports and usage statistics (Firebase)</h2>
-    <p>We use Google Firebase Crashlytics to receive reports when the app crashes (device model, Android version, and technical details of the crash) and Firebase Analytics to count how people use the app, such as how many people finish onboarding. These carry a random app-installation ID. They never include your name, your photos or your readings, and Analytics does not collect your advertising ID.</p>
+    <p>We use Google Firebase Crashlytics to receive reports when the app crashes (device model, Android version, and technical details of the crash) and Firebase Analytics to count how people use the app, such as how many people finish onboarding. If you buy something, Analytics also records which product it was and its price. These carry a random app-installation ID. They never include your name, your photos, your birth details or chart, or your readings, and Analytics does not collect your advertising ID.</p>
 
     <h2>6. Notifications</h2>
     <p>If you choose a rashifal reminder time and allow notifications, the app shows one notification a day. To deliver it, Firebase Cloud Messaging gives your phone a random push token, and the app signs that token up to a Firebase Cloud Messaging topic named after your app language and reminder time (for example, Hindi at 7:00 AM). Our server sends each topic the day's headlines for all 12 rashis, and your phone picks yours: your name and rashi are never sent, and our server keeps nothing about you for this. Turning the reminder off takes your phone out of the topic. You can turn notifications off at any time in the app or in Android settings.</p>
@@ -96,25 +104,25 @@
     <div class="scroll">
     <table>
       <tr><th>Service</th><th>What it receives</th><th>Why</th></tr>
-      <tr><td>Supabase (our server, India)</td><td>Anonymous ID; the Play Integrity result; the IP address and Android ID, hashed, to stop abuse; the palm photo only while a reading is written; the words of your readings for 7 days; your thumbs up or down and any note; if you sign in to buy gems, your Google email address, name, profile picture and account ID, your purchases and your gem balance</td><td>Readings, daily limit, abuse prevention, checking reading quality, your feedback, your gems</td></tr>
-      <tr><td>Google Sign-In</td><td>Your choice of Google account, when you sign in before buying gems</td><td>Keeping your gems with your account</td></tr>
-      <tr><td>Google Play billing</td><td>Your purchase of a gem pack (your payment details stay with Google)</td><td>Selling gem packs, refunds</td></tr>
-      <tr><td>Google Gemini API</td><td>The palm photo and your chosen topics, only while a reading is written</td><td>Writing the reading</td></tr>
+      <tr><td>Supabase (our server, India)</td><td>Anonymous ID; the Play Integrity result; the IP address and Android ID, hashed, to stop abuse; the palm photo only while a reading is written; the words of your readings for 7 days; for My 2027, your birth chart and the words of the report, until you delete them; your thumbs up or down and any note; if you sign in to buy something, your Google email address, name, profile picture and account ID, your purchases and your gem balance</td><td>Readings, daily limit, abuse prevention, checking reading quality, your feedback, your gems, your My 2027 reports</td></tr>
+      <tr><td>Google Sign-In</td><td>Your choice of Google account, when you sign in before buying something</td><td>Keeping your gems and reports with your account</td></tr>
+      <tr><td>Google Play billing</td><td>Your purchase of a gem pack or a My 2027 report, with the random ID of your account and of the report (your payment details stay with Google)</td><td>Selling gem packs and reports, refunds</td></tr>
+      <tr><td>Google Gemini API</td><td>The palm photo and your chosen topics, only while a reading is written; details of your birth chart, only while a My 2027 report is written</td><td>Writing the reading and the report</td></tr>
       <tr><td>Google Play Integrity</td><td>A check of this app and phone, made by Google Play on your phone</td><td>Stopping abuse of the free readings</td></tr>
       <tr><td>Google AdMob</td><td>Advertising ID, IP address, device information, ad interactions; your account's random ID when you watch a gems ad</td><td>Showing and measuring ads, adding gems for an ad</td></tr>
-      <tr><td>Firebase Crashlytics and Analytics</td><td>Installation ID, device model, Android version, crash details, app events</td><td>Fixing crashes, improving the app</td></tr>
+      <tr><td>Firebase Crashlytics and Analytics</td><td>Installation ID, device model, Android version, crash details, app events, what you bought and its price</td><td>Fixing crashes, improving the app</td></tr>
       <tr><td>Firebase Cloud Messaging</td><td>Push token; your app language and reminder time, as a topic</td><td>Your daily rashifal notification</td></tr>
     </table>
     </div>
     <p>All data travels encrypted. We never sell or rent data to anyone.</p>
 
     <h2 id="delete">8. Deleting your data and account</h2>
-    <p>Uninstalling PalmVani deletes everything stored on your phone.</p>
-    <p>To delete your data, and your account if you signed in with Google, from our server: open PalmVani, go to Profile, tap "Delete all my data" and confirm. This removes your anonymous ID or your account, and everything kept with it: your email address, name and picture, your gem balance (unused gems are lost and cannot be restored), your feedback and reading words, and the hashed IP address and phone ID unless they are under a block, which stays until it ends. Records of past purchases and gem changes (the gem pack, the Google Play order number, the time) are kept without your account, because payment and tax rules need them.</p>
+    <p>Uninstalling PalmVani deletes everything the app keeps on your phone. A PDF you saved outside the app stays until you delete it yourself.</p>
+    <p>To delete your data, and your account if you signed in with Google, from our server: open PalmVani, go to Profile, tap "Delete all my data" and confirm. This removes your anonymous ID or your account, and everything kept with it: your email address, name and picture, your gem balance (unused gems are lost and cannot be restored), your feedback and reading words, your My 2027 charts and reports (a report you bought is deleted too, along with our record of its purchase, and cannot be brought back), and the hashed IP address and phone ID unless they are under a block, which stays until it ends. Records of past gem purchases and gem changes (the gem pack, the Google Play order number, the time) are kept without your account, because payment and tax rules need them.</p>
     <p>If you can no longer use the app, email us at the address below with the subject "Delete my PalmVani data" and, if you signed in, the Google email address you used. We will delete your data and reply within 30 days. For any other request, write to the same address.</p>
 
     <h2>9. For entertainment</h2>
-    <p>Palm readings and rashifal are for entertainment and reflection. PalmVani never makes predictions about health, illness, death or lifespan, and its readings are not medical, legal or financial advice.</p>
+    <p>Palm readings, rashifal and My 2027 reports are for entertainment and reflection. PalmVani never makes predictions about health, illness, death or lifespan, and its readings and reports are not medical, legal or financial advice.</p>
 
     <h2>10. Children</h2>
     <p>PalmVani is meant for people aged 18 and over and is not directed at children. If you believe a child has used the app, contact us and we will delete what we can.</p>
@@ -125,24 +133,31 @@
 
   <!-- ===================== HINDI ===================== -->
   <section data-lang="hi" lang="hi">
-    <p>पामवाणी (PalmVani) हस्तरेखा, दैनिक राशिफल और जोड़ों के हथेली मिलान का एक मुफ़्त Android ऐप है, जिसे Interlude Apps ("हम") ने बनाया है। यह नीति बताती है कि ऐप कौन-सा डेटा इस्तेमाल करता है और क्यों। संक्षेप में:</p>
+    <p>पामवाणी (PalmVani) हस्तरेखा, दैनिक राशिफल और जोड़ों के हथेली मिलान का एक मुफ़्त Android ऐप है, जिसमें आप चाहें तो साल की एक पेड रिपोर्ट (मेरा 2027) भी खरीद सकते हैं। इसे Interlude Apps ("हम") ने बनाया है। यह नीति बताती है कि ऐप कौन-सा डेटा इस्तेमाल करता है और क्यों। संक्षेप में:</p>
 
     <div class="card promise">
       <ul>
-        <li><strong>अकाउंट की ज़रूरत नहीं।</strong> रीडिंग, राशिफल और मिलान बिना साइन-अप के चलते हैं। सिर्फ़ जेम खरीदने पर आप Google से साइन इन करते हैं, ताकि नए फ़ोन पर भी आपके जेम सुरक्षित रहें। हम कभी आपका फ़ोन नंबर नहीं माँगते।</li>
+        <li><strong>अकाउंट की ज़रूरत नहीं।</strong> रीडिंग, राशिफल और मिलान बिना साइन-अप के चलते हैं। सिर्फ़ जेम या "मेरा 2027" रिपोर्ट खरीदने पर आप Google से साइन इन करते हैं, ताकि आपकी खरीदी हुई चीज़ें नए फ़ोन पर भी सुरक्षित रहें। हम कभी आपका फ़ोन नंबर नहीं माँगते।</li>
         <li><strong>आपकी हथेली की फ़ोटो कभी सेव नहीं होती</strong>, न आपके फ़ोन में, न हमारे सर्वर पर। उसे एक बार पढ़कर मिटा दिया जाता है।</li>
-        <li><strong>आपका नाम आपके फ़ोन में ही रहता है।</strong> वह हमें कभी नहीं भेजा जाता।</li>
-        <li><strong>हम आपका डेटा नहीं बेचते।</strong> ऐप का ख़र्च विज्ञापनों से, और अगर आप चाहें तो जेम पैक से, चलता है।</li>
+        <li><strong>आप जो नाम और जन्म की जानकारी भरते हैं, वह आपके फ़ोन में ही रहती है।</strong> वह हमें कभी नहीं भेजी जाती। "मेरा 2027" रिपोर्ट के लिए सिर्फ़ उससे बनी जन्म कुंडली भेजी जाती है।</li>
+        <li><strong>हम आपका डेटा नहीं बेचते।</strong> ऐप का ख़र्च विज्ञापनों से, और अगर आप चाहें तो जेम पैक और "मेरा 2027" रिपोर्ट से, चलता है।</li>
       </ul>
     </div>
 
     <h2>1. जो आपके फ़ोन में ही रहता है</h2>
-    <p>आपका नाम, राशि, जिन विषयों पर आप रीडिंग चाहते हैं, आपका रिश्ता (अगर आप बताएँ), आपकी जन्म तिथि और समय (सिर्फ़ तब, जब आप उनसे अपनी चंद्र राशि निकालें), आपके जोड़े हुए पार्टनर और परिवार के नाम और राशि (और उनकी जन्म तिथि और समय, अगर उनसे राशि निकाली हो), ऐप की भाषा और राशिफल याद दिलाने का समय। ये सिर्फ़ आपके फ़ोन में ऐप की निजी स्टोरेज में रहते हैं, ताकि रीडिंग आपके हिसाब से हो; ऐप की भाषा और याद दिलाने का समय रोज़ का नोटिफ़िकेशन भेजने में भी काम आते हैं (भाग 6)। ऐप हटाने पर ये भी मिट जाते हैं।</p>
+    <p>आपका नाम, राशि, जिन विषयों पर आप रीडिंग चाहते हैं, आपका रिश्ता (अगर आप बताएँ), आपकी जन्म तिथि और समय (सिर्फ़ तब, जब आप उनसे अपनी चंद्र राशि निकालें), आपके जोड़े हुए पार्टनर और परिवार के नाम और राशि (और उनकी जन्म तिथि और समय, अगर उनसे राशि निकाली हो), ऐप की भाषा और राशिफल याद दिलाने का समय। ये सिर्फ़ आपके फ़ोन में ऐप की निजी स्टोरेज में रहते हैं, ताकि रीडिंग आपके हिसाब से हो; ऐप की भाषा और याद दिलाने का समय रोज़ का नोटिफ़िकेशन भेजने में भी काम आते हैं (भाग 6)। ऐप हटाने पर ये भी मिट जाते हैं। अगर आपके फ़ोन में बैकअप चालू है, तो Android इनकी एक कॉपी आपके अपने Google अकाउंट में भी रख सकता है, ताकि नए फ़ोन पर ये वापस आ जाएँ; वह कॉपी हम नहीं देख सकते।</p>
     <p>गुण मिलान (कुंडली मिलान) के लिए आप दोनों की जो जन्म तिथि, समय और स्थान भरते हैं, उनका हिसाब आपके फ़ोन पर ही होता है, और वे सिर्फ़ तब तक रहते हैं जब तक ऐप खुला है। वे न कहीं सहेजे जाते हैं, न हमें या किसी और को भेजे जाते हैं।</p>
+    <p>"मेरा 2027" रिपोर्ट के लिए आप जो नाम और जन्म तिथि, समय और स्थान भरते हैं, वे भी आपके फ़ोन में ही रहते हैं। रिपोर्ट खरीदने पर वे उसके साथ ऐप की निजी स्टोरेज में सहेजे जाते हैं, ताकि पता रहे कि रिपोर्ट किसकी है, और वे Android के Google बैकअप में नहीं जाते। जो PDF आप सेव या शेयर करते हैं, उसमें ये दिखते हैं, इसलिए सोचकर भेजें कि किसे भेज रहे हैं।</p>
 
     <h2>2. आपकी हथेली की फ़ोटो</h2>
     <p>जब आप हथेली स्कैन करते हैं या फ़ोटो चुनते हैं, तो वह आपके फ़ोन में छोटी की जाती है और सुरक्षित (HTTPS) कनेक्शन से हमारे सर्वर (Supabase, मुंबई, भारत) पर जाती है। सर्वर उसे आपकी रीडिंग लिखने के लिए Google के Gemini API को भेजता है और फिर उसे हटा देता है। हम फ़ोटो कहीं सेव नहीं करते और उससे आपकी पहचान कभी नहीं करते। हम Gemini की Google की पेड सेवा इस्तेमाल करते हैं, जिसकी शर्तों के तहत Google इसे अपने प्रोडक्ट सुधारने में इस्तेमाल नहीं कर सकता। कैमरा तभी खुलता है जब आप उसे खोलने के लिए टैप करें।</p>
     <p>आपकी रीडिंग के शब्द (फ़ोटो नहीं) हमारे सर्वर पर आपकी बिना नाम की ID के साथ 7 दिन रखे जाते हैं, ताकि हम जाँच सकें कि रीडिंग अच्छी हैं और हमारे नियमों के हिसाब से हैं, और "अच्छा नहीं लगा" वाली राय उसी रीडिंग के साथ पढ़ी जा सके। उसके बाद वे मिटा दिए जाते हैं। आपका नाम उनमें कभी नहीं होता।</p>
+
+    <h2>आपकी "मेरा 2027" रिपोर्ट</h2>
+    <p>"मेरा 2027" साल की आपकी अपनी रिपोर्ट है: पहला हिस्सा मुफ़्त है और पूरी रिपोर्ट खरीदी जा सकती है। आपकी भरी हुई जन्म की जानकारी से जन्म कुंडली आपका फ़ोन ही बनाता है। हमारे सर्वर पर सिर्फ़ कुंडली भेजी जाती है: ग्रहों की राशियाँ और भाव, नक्षत्र, आपकी दशाओं के शुरू और ख़त्म होने के महीने, और 2027 के ग्रह उसमें कहाँ पड़ते हैं। कुंडली में नाम या जन्म तिथि, समय या स्थान नहीं होता। लेकिन ज्योतिष जानने वाला उससे मोटा-मोटा अंदाज़ा लगा सकता है कि व्यक्ति का जन्म कब हुआ, इसलिए हम इसे निजी डेटा मानते हैं।</p>
+    <p>रिपोर्ट के शब्द लिखने के लिए हमारा सर्वर कुंडली की जानकारी आपकी ID के बिना Google के Gemini API को भेजता है। हथेली की फ़ोटो की तरह, यह भी Google की पेड सेवा है, जिसकी शर्तों के तहत Google इसे अपने प्रोडक्ट सुधारने में इस्तेमाल नहीं कर सकता।</p>
+    <p>कुंडली और रिपोर्ट के शब्द, मुफ़्त हिस्सा भी, हमारे सर्वर पर आपकी बिना नाम की ID या आपके अकाउंट के साथ तब तक रखे जाते हैं जब तक आप अपना डेटा न मिटाएँ (भाग 8)। इसी से आपकी खरीदी हुई रिपोर्ट दोबारा खुलती है, हिंदी या अंग्रेज़ी में, और नए फ़ोन पर भी। हम कुंडली का इस्तेमाल विज्ञापनों के लिए नहीं करते और उसे किसी और से साझा नहीं करते।</p>
+    <p>अगर आप किसी और के लिए रिपोर्ट बनाते हैं, तो पहले उनसे पूछ लें।</p>
 
     <h2>आपकी राय</h2>
     <p>रीडिंग या आज के राशिफल के बाद ऐप पूछता है कि वह कैसा लगा। अगर आप अच्छा या अच्छा नहीं लगा पर टैप करते हैं, और चाहें तो छोटी-सी बात लिखते हैं, तो यह आपकी बिना नाम की ID, ऐप की भाषा और वर्ज़न के साथ हमारे सर्वर पर भेजा जाता है, ताकि हम ऐप को बेहतर बना सकें। कृपया अपनी बात में अपना नाम या संपर्क जानकारी न लिखें। आपकी राय आपकी बिना नाम की ID के साथ मिट जाती है।</p>
@@ -153,15 +168,16 @@
 
     <h2>जेम, खरीदारी और Google साइन-इन</h2>
     <p>पहला जोड़ी हथेली मिलान मुफ़्त है, उसके बाद हर मिलान में जेम लगते हैं। जेम आप एक छोटा विज्ञापन देखकर या Google Play से जेम पैक खरीदकर पा सकते हैं। भुगतान Google Play संभालता है: आपके कार्ड, UPI या बैंक की जानकारी हमें कभी नहीं मिलती।</p>
-    <p>पहली खरीदारी से पहले ऐप आपसे Google से साइन इन करने को कहता है, ताकि आपके जेम आपके Google अकाउंट के साथ रहें और नए फ़ोन पर न खोएँ। साइन इन करने पर Google आपका ईमेल पता, नाम और प्रोफ़ाइल फ़ोटो हमारे साथ साझा करता है, और हमारा सर्वर इन्हें, आपके अकाउंट की Google ID के साथ, आपके अकाउंट में रखता है। ईमेल पते का इस्तेमाल हम सिर्फ़ यह दिखाने के लिए करते हैं कि आपके जेम किस अकाउंट में हैं, और अगर आप हमें लिखें तो आपका अकाउंट ढूँढने के लिए। हम आपके नाम या फ़ोटो का इस्तेमाल नहीं करते, आपको मार्केटिंग संदेश नहीं भेजते, और इनमें से कुछ भी किसी से साझा नहीं करते। रीडिंग, राशिफल और राशि व नाम से मिलान के लिए कभी साइन-इन नहीं चाहिए।</p>
-    <p>साइन इन करने पर आपके जेम और मुफ़्त मिलान आपके अकाउंट में आ जाते हैं, और ऐप जो बिना नाम की ID पहले इस्तेमाल कर रहा था, वह उसके साथ रखी हर चीज़ समेत मिटा दी जाती है। उसके बाद, यह नीति जो कुछ आपकी बिना नाम की ID के साथ रखने की बात कहती है, वह आपके अकाउंट के साथ रखा जाता है।</p>
-    <p>हर खरीदारी के लिए हमारा सर्वर जेम पैक, Google Play ऑर्डर नंबर, समय, और खरीदारी का टोकन बदले हुए (हैश किए हुए) रूप में रखता है, ताकि हर खरीदारी एक ही बार गिनी जाए और रिफ़ंड होने पर उसके जेम वापस लिए जा सकें। सर्वर आपका जेम बैलेंस और उसमें हुए हर बदलाव (खरीदारी, विज्ञापन का इनाम, मिलान) की सूची भी रखता है। जब आप जेम वाला विज्ञापन पूरा देखते हैं, तो Google AdMob हमारे सर्वर को आपके अकाउंट की रैंडम ID बताता है, ताकि जेम जोड़े जा सकें।</p>
+    <p>पूरी "मेरा 2027" रिपोर्ट भी Google Play से खरीदी जाती है, हर जन्म कुंडली के लिए एक बार। इसमें जेम नहीं लगते।</p>
+    <p>पहली खरीदारी से पहले ऐप आपसे Google से साइन इन करने को कहता है, ताकि आपके जेम और रिपोर्ट आपके Google अकाउंट के साथ रहें और नए फ़ोन पर न खोएँ। साइन इन करने पर Google आपका ईमेल पता, नाम और प्रोफ़ाइल फ़ोटो हमारे साथ साझा करता है, और हमारा सर्वर इन्हें, आपके अकाउंट की Google ID के साथ, आपके अकाउंट में रखता है। ईमेल पते का इस्तेमाल हम सिर्फ़ यह दिखाने के लिए करते हैं कि आपके जेम और रिपोर्ट किस अकाउंट में हैं, और अगर आप हमें लिखें तो आपका अकाउंट ढूँढने के लिए। हम आपके नाम या फ़ोटो का इस्तेमाल नहीं करते, आपको मार्केटिंग संदेश नहीं भेजते, और इनमें से कुछ भी किसी से साझा नहीं करते। रीडिंग, राशिफल और राशि व नाम से मिलान के लिए कभी साइन-इन नहीं चाहिए।</p>
+    <p>साइन इन करने पर आपके जेम, मुफ़्त मिलान और "मेरा 2027" रिपोर्ट आपके अकाउंट में आ जाते हैं, और ऐप जो बिना नाम की ID पहले इस्तेमाल कर रहा था, वह उसके साथ रखी बाकी हर चीज़ समेत मिटा दी जाती है। उसके बाद, यह नीति जो कुछ आपकी बिना नाम की ID के साथ रखने की बात कहती है, वह आपके अकाउंट के साथ रखा जाता है।</p>
+    <p>हर खरीदारी के लिए हमारा सर्वर यह रखता है कि आपने क्या खरीदा (जेम पैक या रिपोर्ट), Google Play ऑर्डर नंबर, समय, और खरीदारी का टोकन बदले हुए (हैश किए हुए) रूप में, ताकि हर खरीदारी एक ही बार गिनी जाए और रिफ़ंड होने पर उसके जेम वापस लिए जा सकें या रिपोर्ट बंद हो सके। खरीदारी के साथ Google Play को आपके अकाउंट की और रिपोर्ट की रैंडम ID दी जाती है, ताकि भुगतान से वही चीज़ खुले जिसके लिए वह किया गया था। सर्वर आपका जेम बैलेंस और उसमें हुए हर बदलाव (खरीदारी, विज्ञापन का इनाम, मिलान) की सूची भी रखता है। जब आप जेम वाला विज्ञापन पूरा देखते हैं, तो Google AdMob हमारे सर्वर को आपके अकाउंट की रैंडम ID बताता है, ताकि जेम जोड़े जा सकें।</p>
 
     <h2>4. विज्ञापन (Google AdMob)</h2>
     <p>पामवाणी मुफ़्त है क्योंकि इसमें Google AdMob के विज्ञापन आते हैं। विज्ञापन सिर्फ़ आपकी पहली रीडिंग के बाद दिखते हैं और ऐप को कभी नहीं रोकते। विज्ञापन दिखाने, उन्हें मापने और धोखाधड़ी रोकने के लिए Google आपके डिवाइस की विज्ञापन ID, IP पता, IP से अंदाज़न जगह, और आपके डिवाइस व विज्ञापनों पर आपकी गतिविधि की जानकारी ले सकता है। जहाँ क़ानून ज़रूरी बनाता है (जैसे EEA और UK), वहाँ ऐप पहले Google के सहमति फ़ॉर्म से आपकी अनुमति लेता है। आप अपने फ़ोन की Settings → Google → Ads में विज्ञापन ID रीसेट या डिलीट कर सकते हैं, या पर्सनलाइज़्ड विज्ञापन बंद कर सकते हैं। देखें <a href="https://policies.google.com/technologies/partner-sites?hl=hi">Google उसकी सेवाएँ इस्तेमाल करने वाले ऐप्स के डेटा का कैसे इस्तेमाल करता है</a>।</p>
 
     <h2>5. क्रैश रिपोर्ट और इस्तेमाल के आँकड़े (Firebase)</h2>
-    <p>ऐप क्रैश होने पर रिपोर्ट पाने के लिए हम Google Firebase Crashlytics इस्तेमाल करते हैं (डिवाइस मॉडल, Android वर्ज़न और क्रैश की तकनीकी जानकारी), और यह गिनने के लिए Firebase Analytics कि लोग ऐप कैसे इस्तेमाल करते हैं, जैसे कितने लोग शुरुआती सेटअप पूरा करते हैं। इनमें एक रैंडम ऐप-इंस्टॉलेशन ID होती है। इनमें आपका नाम, फ़ोटो या रीडिंग कभी नहीं होती, और Analytics आपकी विज्ञापन ID नहीं लेता।</p>
+    <p>ऐप क्रैश होने पर रिपोर्ट पाने के लिए हम Google Firebase Crashlytics इस्तेमाल करते हैं (डिवाइस मॉडल, Android वर्ज़न और क्रैश की तकनीकी जानकारी), और यह गिनने के लिए Firebase Analytics कि लोग ऐप कैसे इस्तेमाल करते हैं, जैसे कितने लोग शुरुआती सेटअप पूरा करते हैं। अगर आप कुछ खरीदते हैं, तो Analytics यह भी दर्ज करता है कि कौन-सा प्रोडक्ट था और उसकी कीमत। इनमें एक रैंडम ऐप-इंस्टॉलेशन ID होती है। इनमें आपका नाम, फ़ोटो, जन्म की जानकारी, कुंडली या रीडिंग कभी नहीं होती, और Analytics आपकी विज्ञापन ID नहीं लेता।</p>
 
     <h2>6. नोटिफ़िकेशन</h2>
     <p>अगर आप राशिफल का समय चुनते हैं और नोटिफ़िकेशन की अनुमति देते हैं, तो ऐप दिन में एक नोटिफ़िकेशन दिखाता है। इसके लिए Firebase Cloud Messaging आपके फ़ोन को एक रैंडम पुश टोकन देता है, और ऐप उस टोकन को आपकी ऐप की भाषा और याद दिलाने के समय वाले एक Firebase Cloud Messaging टॉपिक से जोड़ता है (जैसे, हिंदी में सुबह 7 बजे)। हमारा सर्वर हर टॉपिक पर सभी 12 राशियों की आज की हेडलाइन भेजता है, और आपका फ़ोन आपकी राशि वाली चुनता है: आपका नाम और राशि कभी नहीं भेजे जाते, और इसके लिए हमारा सर्वर आपके बारे में कुछ नहीं रखता। रिमाइंडर बंद करने पर आपका फ़ोन टॉपिक से हट जाता है। आप नोटिफ़िकेशन कभी भी ऐप में या Android सेटिंग्स में बंद कर सकते हैं।</p>
@@ -170,25 +186,25 @@
     <div class="scroll">
     <table>
       <tr><th>सेवा</th><th>उसे क्या मिलता है</th><th>क्यों</th></tr>
-      <tr><td>Supabase (हमारा सर्वर, भारत)</td><td>बिना नाम की ID; Play Integrity का नतीजा; दुरुपयोग रोकने के लिए IP पता और Android ID, हैश किए हुए; हथेली की फ़ोटो सिर्फ़ रीडिंग लिखे जाने तक; आपकी रीडिंग के शब्द 7 दिन तक; आपकी राय और लिखी हुई बात; अगर आप जेम खरीदने के लिए साइन इन करते हैं, तो आपका Google ईमेल पता, नाम, प्रोफ़ाइल फ़ोटो और अकाउंट ID, आपकी खरीदारी और आपका जेम बैलेंस</td><td>रीडिंग, रोज़ की सीमा, दुरुपयोग रोकना, रीडिंग की गुणवत्ता जाँचना, आपकी राय, आपके जेम</td></tr>
-      <tr><td>Google साइन-इन</td><td>आपका चुना हुआ Google अकाउंट, जब आप जेम खरीदने से पहले साइन इन करते हैं</td><td>आपके जेम आपके अकाउंट के साथ रखना</td></tr>
-      <tr><td>Google Play बिलिंग</td><td>जेम पैक की आपकी खरीदारी (भुगतान की जानकारी Google के पास ही रहती है)</td><td>जेम पैक बेचना, रिफ़ंड</td></tr>
-      <tr><td>Google Gemini API</td><td>हथेली की फ़ोटो और आपके चुने विषय, सिर्फ़ रीडिंग लिखे जाने तक</td><td>रीडिंग लिखना</td></tr>
+      <tr><td>Supabase (हमारा सर्वर, भारत)</td><td>बिना नाम की ID; Play Integrity का नतीजा; दुरुपयोग रोकने के लिए IP पता और Android ID, हैश किए हुए; हथेली की फ़ोटो सिर्फ़ रीडिंग लिखे जाने तक; आपकी रीडिंग के शब्द 7 दिन तक; "मेरा 2027" के लिए आपकी जन्म कुंडली और रिपोर्ट के शब्द, जब तक आप उन्हें न मिटाएँ; आपकी राय और लिखी हुई बात; अगर आप कुछ खरीदने के लिए साइन इन करते हैं, तो आपका Google ईमेल पता, नाम, प्रोफ़ाइल फ़ोटो और अकाउंट ID, आपकी खरीदारी और आपका जेम बैलेंस</td><td>रीडिंग, रोज़ की सीमा, दुरुपयोग रोकना, रीडिंग की गुणवत्ता जाँचना, आपकी राय, आपके जेम, आपकी "मेरा 2027" रिपोर्ट</td></tr>
+      <tr><td>Google साइन-इन</td><td>आपका चुना हुआ Google अकाउंट, जब आप कुछ खरीदने से पहले साइन इन करते हैं</td><td>आपके जेम और रिपोर्ट आपके अकाउंट के साथ रखना</td></tr>
+      <tr><td>Google Play बिलिंग</td><td>जेम पैक या "मेरा 2027" रिपोर्ट की आपकी खरीदारी, आपके अकाउंट की और रिपोर्ट की रैंडम ID के साथ (भुगतान की जानकारी Google के पास ही रहती है)</td><td>जेम पैक और रिपोर्ट बेचना, रिफ़ंड</td></tr>
+      <tr><td>Google Gemini API</td><td>हथेली की फ़ोटो और आपके चुने विषय, सिर्फ़ रीडिंग लिखे जाने तक; आपकी जन्म कुंडली की जानकारी, सिर्फ़ "मेरा 2027" रिपोर्ट लिखे जाने तक</td><td>रीडिंग और रिपोर्ट लिखना</td></tr>
       <tr><td>Google Play Integrity</td><td>इस ऐप और फ़ोन की जाँच, जो Google Play आपके फ़ोन पर करता है</td><td>मुफ़्त रीडिंग का दुरुपयोग रोकना</td></tr>
       <tr><td>Google AdMob</td><td>विज्ञापन ID, IP पता, डिवाइस की जानकारी, विज्ञापनों पर गतिविधि; जेम वाला विज्ञापन देखने पर आपके अकाउंट की रैंडम ID</td><td>विज्ञापन दिखाना और मापना, विज्ञापन के जेम जोड़ना</td></tr>
-      <tr><td>Firebase Crashlytics और Analytics</td><td>इंस्टॉलेशन ID, डिवाइस मॉडल, Android वर्ज़न, क्रैश की जानकारी, ऐप इवेंट</td><td>क्रैश ठीक करना, ऐप बेहतर बनाना</td></tr>
+      <tr><td>Firebase Crashlytics और Analytics</td><td>इंस्टॉलेशन ID, डिवाइस मॉडल, Android वर्ज़न, क्रैश की जानकारी, ऐप इवेंट, आपने क्या खरीदा और उसकी कीमत</td><td>क्रैश ठीक करना, ऐप बेहतर बनाना</td></tr>
       <tr><td>Firebase Cloud Messaging</td><td>पुश टोकन; टॉपिक के रूप में आपकी ऐप की भाषा और याद दिलाने का समय</td><td>आपका रोज़ का राशिफल नोटिफ़िकेशन</td></tr>
     </table>
     </div>
     <p>सारा डेटा एन्क्रिप्टेड होकर जाता है। हम किसी को भी डेटा बेचते या किराए पर नहीं देते।</p>
 
     <h2 id="delete-hi">8. अपना डेटा और अकाउंट मिटाना</h2>
-    <p>पामवाणी हटाने पर आपके फ़ोन में रखा सब कुछ मिट जाता है।</p>
-    <p>हमारे सर्वर से अपना डेटा, और अगर आपने Google से साइन इन किया है तो अपना अकाउंट, मिटाने के लिए: पामवाणी खोलें, प्रोफ़ाइल में जाएँ, "मेरा सारा डेटा मिटाएँ" पर टैप करें और पुष्टि करें। इससे आपकी बिना नाम की ID या आपका अकाउंट, और उसके साथ रखा सब कुछ मिट जाता है: आपका ईमेल पता, नाम और फ़ोटो, आपका जेम बैलेंस (बचे हुए जेम खो जाते हैं और वापस नहीं मिलते), आपकी राय और रीडिंग के शब्द, और हैश किए हुए IP पते और फ़ोन की ID, जब तक उन पर कोई रोक लागू न हो; रोक अपना समय पूरा होने तक बनी रहती है। पिछली खरीदारी और जेम में हुए बदलावों का रिकॉर्ड (जेम पैक, Google Play ऑर्डर नंबर, समय) आपके अकाउंट के बिना रखा जाता है, क्योंकि भुगतान और टैक्स के नियमों के लिए यह ज़रूरी है।</p>
+    <p>पामवाणी हटाने पर वह सब मिट जाता है जो ऐप आपके फ़ोन में रखता है। जो PDF आपने ऐप के बाहर सेव की है, वह तब तक रहती है जब तक आप उसे ख़ुद न मिटाएँ।</p>
+    <p>हमारे सर्वर से अपना डेटा, और अगर आपने Google से साइन इन किया है तो अपना अकाउंट, मिटाने के लिए: पामवाणी खोलें, प्रोफ़ाइल में जाएँ, "मेरा सारा डेटा मिटाएँ" पर टैप करें और पुष्टि करें। इससे आपकी बिना नाम की ID या आपका अकाउंट, और उसके साथ रखा सब कुछ मिट जाता है: आपका ईमेल पता, नाम और फ़ोटो, आपका जेम बैलेंस (बचे हुए जेम खो जाते हैं और वापस नहीं मिलते), आपकी राय और रीडिंग के शब्द, आपकी "मेरा 2027" कुंडलियाँ और रिपोर्ट (खरीदी हुई रिपोर्ट भी, उसकी खरीदारी के हमारे रिकॉर्ड के साथ, और वह वापस नहीं लाई जा सकती), और हैश किए हुए IP पते और फ़ोन की ID, जब तक उन पर कोई रोक लागू न हो; रोक अपना समय पूरा होने तक बनी रहती है। जेम की पिछली खरीदारी और जेम में हुए बदलावों का रिकॉर्ड (जेम पैक, Google Play ऑर्डर नंबर, समय) आपके अकाउंट के बिना रखा जाता है, क्योंकि भुगतान और टैक्स के नियमों के लिए यह ज़रूरी है।</p>
     <p>अगर आप ऐप इस्तेमाल नहीं कर पा रहे हैं, तो नीचे दिए पते पर "Delete my PalmVani data" विषय के साथ ईमेल करें, और अगर आपने साइन इन किया था तो वह Google ईमेल पता भी लिखें। हम 30 दिनों के अंदर आपका डेटा मिटाकर जवाब देंगे। किसी और अनुरोध के लिए भी इसी पते पर लिखें।</p>
 
     <h2>9. मनोरंजन के लिए</h2>
-    <p>हस्तरेखा रीडिंग और राशिफल मनोरंजन और सोच-विचार के लिए हैं। पामवाणी स्वास्थ्य, बीमारी, मृत्यु या उम्र के बारे में कभी कोई भविष्यवाणी नहीं करता, और इसकी रीडिंग डॉक्टरी, क़ानूनी या आर्थिक सलाह नहीं है।</p>
+    <p>हस्तरेखा रीडिंग, राशिफल और "मेरा 2027" रिपोर्ट मनोरंजन और सोच-विचार के लिए हैं। पामवाणी स्वास्थ्य, बीमारी, मृत्यु या उम्र के बारे में कभी कोई भविष्यवाणी नहीं करता, और इसकी रीडिंग और रिपोर्ट डॉक्टरी, क़ानूनी या आर्थिक सलाह नहीं है।</p>
 
     <h2>10. बच्चे</h2>
     <p>पामवाणी 18 साल और उससे ज़्यादा उम्र के लोगों के लिए है, बच्चों के लिए नहीं। अगर आपको लगता है कि किसी बच्चे ने ऐप इस्तेमाल किया है, तो हमसे संपर्क करें, हम जो डेटा मिटा सकते हैं मिटा देंगे।</p>
