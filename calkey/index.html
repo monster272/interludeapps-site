@@ -23,7 +23,7 @@
 <meta property="og:image" content="https://calkey.app/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Calkey: write what you ate, in any language. A journal with three meals and 440 calories left.">
+<meta property="og:image:alt" content="Calkey. Words in, numbers out. 2 roti aur dal makhani, 1 katori dahi, logged as 520 calories.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Calkey: AI calorie and macro tracker">
 <meta name="twitter:description" content="Log calories and macros by typing what you ate, in your own language. Now on Google Play for Android.">
@@ -206,6 +206,7 @@ html.anim .hero h1 .h-out{color:rgba(237,243,241,.44)}
 .hero-card{grid-column:9/span 4;align-self:end}
 .scroll-hint{position:absolute;left:50%;bottom:18px;z-index:3;transform:translateX(-50%);display:none;flex-direction:column;align-items:center;gap:8px;font-size:12.5px;color:var(--fg3)}
 html.pin .scroll-hint{display:flex}
+.scroll-hint.short{bottom:9px}.scroll-hint.short i{display:none}.scroll-hint.none{visibility:hidden}
 .scroll-hint i{display:block;width:1.5px;height:28px;background:linear-gradient(var(--fg3),transparent);animation:drip 2.2s var(--ease) infinite}
 @keyframes drip{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 
@@ -252,7 +253,7 @@ html.pin .scroll-hint{display:flex}
 .belief-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gap);align-items:end}
 .statement{grid-column:1/span 8;font-family:var(--display);font-size:clamp(1.75rem,1.1rem + 2vw,3.05rem);line-height:1.16;letter-spacing:-.022em;font-weight:450;font-optical-sizing:auto}
 .statement .w{transition:color .35s}
-html.anim .statement .w{color:rgba(237,243,241,.26)}
+html.anim .statement .w{color:rgba(237,243,241,.4)}
 html.anim .statement .w.lit{color:var(--fg)}
 .belief-side{grid-column:10/span 3;display:grid;gap:18px;color:var(--fg2);font-size:15.5px}
 .belief-side .link{justify-self:start;margin-top:6px}
@@ -413,7 +414,9 @@ html.anim .step.on .n,html.anim .step.on h3,html.anim .step.on p{opacity:1}
 .ww-minus{position:absolute;right:12px;top:12px;z-index:3;width:30px;height:30px;border-radius:50%;background:rgba(8,18,21,.35);display:grid;place-items:center;opacity:.35;transition:opacity .3s}
 .ww-minus i{width:12px;height:2px;border-radius:2px;background:var(--fg)}
 .wwidget.fresh .ww-minus{opacity:1}
-.ww-tap{position:absolute;left:0;right:0;bottom:16px;z-index:2;text-align:center;font-size:12.5px;color:rgba(237,243,241,.8)}
+.ww-add{position:absolute;inset:0;z-index:2;display:flex;align-items:flex-end;justify-content:center;padding-bottom:16px;border-radius:30px;font-size:12.5px;color:rgba(237,243,241,.8)}
+.ww-add:focus-visible{outline-offset:-4px;border-radius:30px}
+.ww-minus:hover,.ww-minus:focus-visible{opacity:1}
 .feats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(32px,6vw,96px);margin-top:clamp(64px,8vw,112px)}
 .feat{display:grid;grid-template-columns:30px 1fr;gap:18px;padding:24px 0;border-top:1px solid var(--rule)}
 .feat svg{width:24px;height:24px;color:var(--aqua);margin-top:3px}
@@ -480,13 +483,14 @@ html:not(.anim) .marq span{gap:26px}
 .foot-col a{color:var(--fg2);transition:color .25s}
 .foot-col a:hover{color:var(--aqua)}
 .foot-word{margin-top:clamp(56px,8vw,120px);font:500 clamp(4rem,1rem + 17vw,17rem)/.9 var(--display);letter-spacing:-.05em;color:rgba(237,243,241,.055);white-space:nowrap;user-select:none;overflow:hidden;padding-bottom:.08em}
+.foot-word::before{content:"calkey"}
 .foot-word .pen{width:.05em;height:.6em;vertical-align:0;margin-left:.05em;background:var(--volt);opacity:.45}
 .foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:22px;padding-top:22px;border-top:1px solid var(--rule);color:var(--fg3);font-size:14px}
 
 /* ---------- phone dock ---------- */
-.dock{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;padding:12px var(--gutter) calc(12px + env(safe-area-inset-bottom));background:linear-gradient(180deg,transparent,rgba(8,18,21,.92) 38%);transform:translateY(110%);transition:transform .5s var(--ease)}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;padding:12px var(--gutter) calc(12px + env(safe-area-inset-bottom));background:linear-gradient(180deg,transparent,rgba(8,18,21,.92) 38%);transform:translateY(110%);visibility:hidden;transition:transform .5s var(--ease),visibility 0s .5s}
 .dock .btn{width:100%}
-.dock.show{transform:none}
+.dock.show{transform:none;visibility:visible;transition:transform .5s var(--ease)}
 
 /* ---------- responsive ---------- */
 @media (max-width:1100px){
@@ -570,6 +574,7 @@ html:not(.anim) .marq span{gap:26px}
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
 </style>
+<noscript><style>.bars,.js-only{display:none!important}.lang-grid>noscript{display:block;grid-column:1/span 6}.nojs-meals li{display:flex;justify-content:space-between;gap:24px;padding:14px 0;border-bottom:1px solid var(--rule)}.nojs-meals .fig{font-size:20px}@media (max-width:960px){.lang-grid>noscript{grid-column:1/-1}}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -626,7 +631,7 @@ html:not(.anim) .marq span{gap:26px}
           <a class="btn btn-volt" href="https://play.google.com/store/apps/details?id=com.calkey.app&amp;referrer=utm_source%3Dcalkey.app%26utm_campaign%3Dhero">Get it on Google Play<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="btn btn-ghost" href="#how">See how it reads a meal</a>
         </div>
-        <p class="fine">For Android. In India first, more countries soon.</p>
+        <p class="fine">For Android, in over 170 countries.</p>
         <p class="ios-nudge" data-ios-nudge hidden><svg aria-hidden="true"><use href="#i-phone"/></svg><span>Looks like you're on an iPhone. Calkey is on Android only for now.</span></p>
       </div>
 
@@ -676,18 +681,25 @@ html:not(.anim) .marq span{gap:26px}
   <div class="container">
     <div class="head">
       <h2 class="h2">Write it the way you'd say it.</h2>
-      <p class="lead">Six meals in six languages, as the app answered them. Pick one to see what came back.</p>
+      <p class="lead">Six meals in six languages, as the app answered them.<span class="js-only"> Pick one to see what came back.</span></p>
     </div>
     <div class="lang-grid">
       <div class="bars" role="tablist" aria-label="Meals by language" data-bars></div>
+      <noscript><ul class="nojs-meals">
+        <li><span lang="en">6 oz salmon with rice and broccoli</span><span class="fig">535</span></li>
+        <li><span lang="hi">दो रोटी, पनीर की सब्ज़ी और एक कटोरी दाल</span><span class="fig">590</span></li>
+        <li><span lang="pt-BR">2 conchas de feijão com arroz e frango grelhado</span><span class="fig">475</span></li>
+        <li><span lang="es">2 tacos de pollo con frijoles</span><span class="fig">460</span></li>
+        <li><span lang="id">nasi goreng 1 centong pakai telur</span><span class="fig">290</span></li>
+      </ul></noscript>
       <div class="readout" id="lang-panel" role="tabpanel" data-readout>
         <div class="swap" data-rswap>
           <p class="r-lang" data-rlang>Hinglish</p>
           <p class="r-line" data-rline>2 roti aur dal makhani, 1 katori dahi</p>
         </div>
-        <ul class="r-items swap" data-ritems></ul>
+        <ul class="r-items swap" data-ritems><li class="r-item"><span><b lang="hi-Latn">roti</b><small>2 rotis</small></span><span><span class="fig">200</span><span class="unit">cal</span></span></li><li class="r-item"><span><b lang="hi-Latn">dal makhani</b><small>1 katori, about 150 g</small></span><span><span class="fig">230</span><span class="unit">cal</span></span></li><li class="r-item"><span><b lang="hi-Latn">curd</b><small>1 katori, about 150 g</small></span><span><span class="fig">90</span><span class="unit">cal</span></span></li></ul>
         <div class="r-total"><span>Together</span><span><span class="fig" data-rtotal>520</span><span class="unit">cal</span></span></div>
-        <div class="macro" data-rmacro></div>
+        <div class="macro" data-rmacro><div class="P"><b>P 20 g</b><i style="--w:.152"></i></div><div class="C"><b>C 67 g</b><i style="--w:.508"></i></div><div class="F"><b>F 20 g</b><i style="--w:.341"></i></div></div>
       </div>
     </div>
     <p class="caption">Real answers from Calkey. Every figure is an estimate you can change.</p>
@@ -835,12 +847,13 @@ html:not(.anim) .marq span{gap:26px}
       </div>
       <div class="device">
         <div class="stagebox">
-          <button class="wwidget" type="button" style="--lvl:.62" data-ww aria-label="Water widget: 1,250 ml today. Add a glass.">
+          <div class="wwidget" role="group" aria-label="Water widget" style="--lvl:.62" data-ww>
             <span class="ww-water"><svg viewBox="0 0 480 16" preserveAspectRatio="none" aria-hidden="true"><path class="w2" d="M0 8C30 13 30 13 60 8S90 3 120 8 150 13 180 8 210 3 240 8 270 13 300 8 330 3 360 8 390 13 420 8 450 3 480 8V16H0Z"/><path class="w1" d="M0 9C30 4 30 4 60 9S90 14 120 9 150 4 180 9 210 14 240 9 270 4 300 9 330 14 360 9 390 4 420 9 450 14 480 9V16H0Z"/></svg></span>
             <span class="ww-txt"><span class="fig"><span data-wml>1,250</span><span class="ok"><svg aria-hidden="true"><use href="#i-check"/></svg></span></span><small>ml today</small></span>
-            <span class="ww-minus" aria-hidden="true"><i></i></span>
-            <span class="ww-tap" aria-hidden="true">Tap for a glass</span>
-          </button>
+            <button class="ww-add" type="button" data-ww-add>Tap for a glass</button>
+            <button class="ww-minus" type="button" aria-label="Take a glass back" data-ww-minus><i aria-hidden="true"></i></button>
+            <span class="vh" aria-live="polite" data-ww-say></span>
+          </div>
         </div>
         <div><h3>A glass of water is one tap</h3><p>The home-screen widget fills as you drink, and "2 glasses of water" typed on the line counts too. Try it: each tap is a glass.</p></div>
       </div>
@@ -883,7 +896,7 @@ html:not(.anim) .marq span{gap:26px}
     <div class="faq-grid">
     <h2 class="h2">Before you ask.</h2>
     <div class="faq">
-      <details><summary>Where can I get it?<i aria-hidden="true"></i></summary><p>On <a href="https://play.google.com/store/apps/details?id=com.calkey.app&amp;referrer=utm_source%3Dcalkey.app%26utm_campaign%3Dfaq">Google Play</a>, for Android. It is in India for now, and more countries follow soon.</p></details>
+      <details><summary>Where can I get it?<i aria-hidden="true"></i></summary><p>On <a href="https://play.google.com/store/apps/details?id=com.calkey.app&amp;referrer=utm_source%3Dcalkey.app%26utm_campaign%3Dfaq">Google Play</a>, for Android, in over 170 countries.</p></details>
       <details><summary>Is it on iPhone?<i aria-hidden="true"></i></summary><p>Not yet. Calkey is on Android only for now.</p></details>
       <details><summary>Which languages can I write in?<i aria-hidden="true"></i></summary><p>Any language you'd text in: English, Hindi, Hinglish, Spanish, Portuguese, Bahasa, Arabic and more, mixed however you like. The app itself is in English, Hindi, Brazilian Portuguese, Spanish, Indonesian and German.</p></details>
       <details><summary>How does it know my country's measures?<i aria-hidden="true"></i></summary><p>Calkey works out your country from your phone the first time you open it, and keeps that answer. It only decides what plain words like "cup" and "bowl" mean. Words such as katori, concha or centong mean the same thing everywhere, and a size you name, like "200 ml", always wins.</p></details>
@@ -901,7 +914,7 @@ html:not(.anim) .marq span{gap:26px}
   <svg class="cta-line" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path data-ctaline d="M0 60"/></svg>
   <div class="container cta-inner">
     <h2 class="h2">Write your first meal today.</h2>
-    <p class="cta-side">Calkey is on Google Play for Android, in India first. More countries are next.</p>
+    <p class="cta-side">Calkey is on Google Play for Android, in over 170 countries.</p>
     <div class="actions">
       <a class="btn btn-volt" href="https://play.google.com/store/apps/details?id=com.calkey.app&amp;referrer=utm_source%3Dcalkey.app%26utm_campaign%3Dcta">Get it on Google Play<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
       <a class="btn btn-ghost" href="https://calkey.app/calories/">Read the calorie guide</a>
@@ -934,12 +947,12 @@ html:not(.anim) .marq span{gap:26px}
         <li><a href="delete-account.html">Delete account</a></li>
       </ul></div>
     </div>
-    <div class="foot-word" aria-hidden="true">calkey<i class="pen"></i></div>
+    <div class="foot-word" aria-hidden="true"><i class="pen"></i></div>
     <div class="foot-bottom"><span>© 2026 Interludeapps</span><span>Estimates, not medical advice.</span></div>
   </div>
 </footer>
 
-<div class="dock" data-dock><a class="btn btn-volt" href="https://play.google.com/store/apps/details?id=com.calkey.app&amp;referrer=utm_source%3Dcalkey.app%26utm_campaign%3Ddock">Get it on Google Play<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+<div class="dock" data-dock role="region" aria-label="Get Calkey"><a class="btn btn-volt" href="https://play.google.com/store/apps/details?id=com.calkey.app&amp;referrer=utm_source%3Dcalkey.app%26utm_campaign%3Ddock">Get it on Google Play<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
 
 <script>
 (() => {
@@ -983,11 +996,14 @@ html:not(.anim) .marq span{gap:26px}
   function setMenu(open) {
     menuOpen = open; menu.hidden = !open; menuBtn.setAttribute("aria-expanded", open);
     document.body.style.overflow = open ? "hidden" : "";
+    [$(".skip"), $("main"), $("footer"), dock].forEach(el => el.inert = open);
     nav.classList.remove("away");
     onScroll();
   }
   menuBtn.addEventListener("click", () => setMenu(!menuOpen));
   menu.addEventListener("click", e => { if (e.target.closest("a")) setMenu(false); });
+  // A tablet turned on its side gets the desktop nav, which has no button to close the menu.
+  matchMedia("(max-width:960px)").addEventListener("change", e => { if (!e.matches && menuOpen) setMenu(false); });
   addEventListener("keydown", e => { if (e.key === "Escape" && menuOpen) { setMenu(false); menuBtn.focus(); } });
   addEventListener("scroll", onScroll, { passive: true });
   onScroll();
@@ -1020,6 +1036,10 @@ html:not(.anim) .marq span{gap:26px}
   function layout() {
     const r = pin.getBoundingClientRect(), dpr = Math.min(2, devicePixelRatio || 1);
     W = r.width; H = r.height;
+    // On a short screen the journal card reaches the scroll hint: its line goes first, then the words.
+    hint.classList.remove("short", "none");
+    const cardB = $(".jcard").getBoundingClientRect().bottom + 6;
+    if (hint.getBoundingClientRect().top < cardB && W <= 960) { hint.classList.add("short"); if (hint.getBoundingClientRect().top < cardB) hint.classList.add("none"); }
     for (const [c, x] of [[canvas, ctx], [fly, ctx2]]) { c.width = Math.round(W * dpr); c.height = Math.round(H * dpr); x.setTransform(dpr, 0, 0, dpr, 0, 0); }
     const R = rnd(7919), wide = W > 960;
     // What the noise must never cross: the headline, the lede, the buttons, the fine line, the card.
@@ -1376,20 +1396,23 @@ html:not(.anim) .marq span{gap:26px}
   })(); else nDone();
 
   /* ------------------------------------------------ around: the water widget, one tap a glass */
-  const ww = $("[data-ww]"), wml = $("[data-wml]"), WGOAL = 2000;
-  let ml = 1250, wTimer = 0;
+  const ww = $("[data-ww]"), wml = $("[data-wml]"), wsay = $("[data-ww-say]"), WGOAL = 2000;
+  let ml = 1250, wTimer = 0, wRun = 0;
   const level = v => Math.min(.94, .1 + .84 * v / WGOAL).toFixed(3);
-  ww.addEventListener("click", e => {
+  // The minus takes a glass back whenever it is tapped; it only shows clearer just after a glass.
+  function pour(by) {
     const before = ml;
-    ml = e.target.closest(".ww-minus") && ww.classList.contains("fresh") ? Math.max(0, ml - 250) : ml + 250;
+    ml = Math.max(0, ml + by);
     ww.style.setProperty("--lvl", level(ml));
     ww.classList.toggle("goal", ml >= WGOAL);
-    ww.setAttribute("aria-label", `Water widget: ${fmt(ml)} ml today. Add a glass.`);
-    const s0 = performance.now();
-    const step = t => { const k = anim ? ease(clamp((t - s0) / 900)) : 1; wml.textContent = fmt(before + (ml - before) * k); if (k < 1) requestAnimationFrame(step); };
+    wsay.textContent = `${fmt(ml)} ml today`;
+    const s0 = performance.now(), my = ++wRun;
+    const step = t => { if (my !== wRun) return; const k = anim ? ease(clamp((t - s0) / 900)) : 1; wml.textContent = fmt(before + (ml - before) * k); if (k < 1) requestAnimationFrame(step); };
     requestAnimationFrame(step);
-    ww.classList.add("fresh"); clearTimeout(wTimer); wTimer = setTimeout(() => ww.classList.remove("fresh"), 5000);
-  });
+    ww.classList.toggle("fresh", by > 0); clearTimeout(wTimer); wTimer = setTimeout(() => ww.classList.remove("fresh"), 5000);
+  }
+  $("[data-ww-add]").addEventListener("click", () => pour(250));
+  $("[data-ww-minus]").addEventListener("click", () => pour(-250));
   ww.style.setProperty("--lvl", level(ml));
 
   /* ------------------------------------------------ marquee and the closing line */
