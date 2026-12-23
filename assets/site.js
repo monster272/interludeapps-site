@@ -19,7 +19,7 @@
   function endIntro() {
     if (curtain) curtain.remove();
     doc.classList.remove("intro-on");
-    try { sessionStorage.setItem("ia-intro", "1"); } catch (e) {}
+    try { localStorage.setItem("ia-intro", "1"); } catch (e) {}
   }
   if (still || !gsap || !ST) { endIntro(); return; }
   gsap.registerPlugin(ST);
@@ -77,27 +77,27 @@
     var brand = document.querySelector(".bar .brand");
     mark.innerHTML = mark.textContent.split("").map(function (c) { return '<span class="l">' + c + "</span>"; }).join("");
     var letters = mark.querySelectorAll(".l");
-    var hellos = [["Hello", "en"], ["नमस्ते", "hi"], ["Olá", "pt"], ["Halo", "id"], ["Hola", "es"], ["Hallo", "de"]];
+    var hellos = [["Hello", "en"], ["नमस्ते", "hi"]];
     gsap.set(letters, { yPercent: 60, opacity: 0, "--g": 200, "--s": "75%" });
-    intro.to(".intro-foot .bar-line b", { scaleX: 1, duration: 2.7, ease: "power1.inOut" }, 0);
+    intro.to(".intro-foot .bar-line b", { scaleX: 1, duration: 1.6, ease: "power1.inOut" }, 0);
     hellos.forEach(function (h, i) {
-      var at = 0.15 + i * 0.24;
+      var at = 0.1 + i * 0.3;
       intro.add(function () { greet.textContent = h[0]; greet.lang = h[1]; }, at)
         .fromTo(greet, { opacity: 0, y: 16, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.2, ease: "power3.out" }, at);
       if (i < hellos.length - 1) intro.to(greet, { opacity: 0, y: -12, filter: "blur(8px)", duration: 0.12, ease: "power2.in" }, at + 0.16);
     });
-    intro.to(greet, { opacity: 0, scale: 0.9, filter: "blur(14px)", duration: 0.3, ease: "power2.in" }, 0.15 + hellos.length * 0.24)
+    intro.to(greet, { opacity: 0, scale: 0.9, filter: "blur(14px)", duration: 0.25, ease: "power2.in" }, 0.1 + hellos.length * 0.3)
       .set(mark, { opacity: 1 }, "-=0.1")
-      .to(letters, { yPercent: 0, opacity: 1, duration: 0.7, ease: "expo.out", stagger: 0.03 }, "-=0.15")
-      .to(letters, { "--g": 800, "--s": "100%", duration: 0.75, ease: "expo.inOut", stagger: 0.025 }, "<")
+      .to(letters, { yPercent: 0, opacity: 1, duration: 0.5, ease: "expo.out", stagger: 0.02 }, "-=0.15")
+      .to(letters, { "--g": 800, "--s": "100%", duration: 0.5, ease: "expo.inOut", stagger: 0.02 }, "<")
       .addLabel("land", "+=0.05")
       // FLIP: the curtain's wordmark flies into the bar and becomes the brand.
       .to(mark, { x: function () { return flip().x; }, y: function () { return flip().y; }, scale: function () { return flip().k; },
-        color: function () { return getComputedStyle(brand).color; }, duration: 1.05, ease: "expo.inOut" }, "land")
-      .to(".orbs, .grain, .intro-foot", { opacity: 0, duration: 0.6, ease: "power2.out" }, "land")
-      .to(curtain, { clipPath: "inset(0 0 100% 0)", duration: 1.05, ease: "expo.inOut" }, "land+=0.2")
-      .set(brand, { opacity: 1 }, "land+=1.05")
-      .set(mark, { opacity: 0 }, "land+=1.05");
+        color: function () { return getComputedStyle(brand).color; }, duration: 0.8, ease: "expo.inOut" }, "land")
+      .to(".orbs, .grain, .intro-foot", { opacity: 0, duration: 0.4, ease: "power2.out" }, "land")
+      .to(curtain, { clipPath: "inset(0 0 100% 0)", duration: 0.8, ease: "expo.inOut" }, "land+=0.1")
+      .set(brand, { opacity: 1 }, "land+=0.8")
+      .set(mark, { opacity: 0 }, "land+=0.8");
     var flipped = null;
     function flip() {
       if (!flipped) {
@@ -110,9 +110,11 @@
     window.addEventListener("keydown", skip, { once: true });
     curtain.addEventListener("pointerdown", skip, { once: true });
   }
-  intro.from(".hero h1 .in", { yPercent: 110, duration: 1.2, ease: "expo.out", stagger: 0.09 }, playing ? "land+=0.6" : 0.1)
-    .from(".icons img", { scale: 0, rotate: -40, duration: 1.1, ease: "back.out(1.6)", stagger: 0.12 }, "-=0.7")
-    .from(".hero-foot > *", { y: 18, opacity: 0, duration: 0.9, ease: "expo.out", stagger: 0.06 }, "-=0.8");
+  // The hero's text starts while the curtain lifts and never fades from nothing, so it counts as on screen early.
+  var heroAt = playing ? "land+=0.2" : 0.1;
+  intro.from(".hero h1 .in", { yPercent: 110, duration: 1.2, ease: "expo.out", stagger: 0.09 }, heroAt)
+    .from(".hero-foot > *", { y: 18, duration: 0.9, ease: "expo.out", stagger: 0.06 }, heroAt)
+    .from(".icons img", { scale: 0, rotate: -40, duration: 1.1, ease: "back.out(1.6)", stagger: 0.12 }, "-=0.7");
 
   if (fine) {
     var mx = -9999, my = -9999, raf = 0;

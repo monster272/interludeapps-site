@@ -35,13 +35,13 @@
   "address": { "@type": "PostalAddress", "addressCountry": "IN" }
 }
 </script>
-<script>(function(d){d.classList.add("js");try{if(!sessionStorage.getItem("ia-intro")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){d.classList.add("intro-on");history.scrollRestoration="manual";scrollTo(0,0)}}catch(e){}})(document.documentElement);</script>
+<script>(function(d){d.classList.add("js");try{if(!localStorage.getItem("ia-intro")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){d.classList.add("intro-on");history.scrollRestoration="manual";scrollTo(0,0)}}catch(e){}})(document.documentElement);</script>
 <style>
   @font-face {
     font-family: "Archivo";
     src: url("/assets/fonts/archivo.woff2") format("woff2");
-    font-weight: 100 900;
-    font-stretch: 62% 125%;
+    font-weight: 300 800;
+    font-stretch: 100%;
     font-display: swap;
   }
   @font-face {
@@ -111,9 +111,9 @@
   .intro-on .curtain {
     display: grid; place-items: center; position: fixed; inset: 0; z-index: 90; overflow: hidden;
     background: #0B0B0C; color: #F3F3F1; font-family: var(--display);
-    animation: curtain-failsafe 0s 6s forwards;
+    animation: curtain-failsafe 0s 3.5s forwards;
   }
-  .intro-on .bar .brand { opacity: 0; animation: brand-failsafe 0s 6s forwards; }
+  .intro-on .bar .brand { opacity: 0; animation: brand-failsafe 0s 3.5s forwards; }
   @keyframes curtain-failsafe { to { visibility: hidden; } }
   @keyframes brand-failsafe { to { opacity: 1; } }
   .orbs { position: absolute; inset: -20%; filter: blur(70px) saturate(1.2); opacity: .9; }
@@ -483,10 +483,10 @@
       </div>
       <figure class="stage">
         <div class="hand">
-          <figure><img src="/assets/pv-shot-1.webp" width="540" height="960" alt="PalmVani store screen: read your palm with AI, in Hindi or English."></figure>
-          <figure><img src="/assets/pv-shot-2.webp" width="540" height="960" alt="PalmVani store screen."></figure>
-          <figure><img src="/assets/pv-shot-3.webp" width="540" height="960" alt="PalmVani store screen."></figure>
-          <figure><img src="/assets/pv-shot-4.webp" width="540" height="960" alt="PalmVani store screen."></figure>
+          <figure><img src="/assets/pv-shot-1.webp" width="540" height="960" loading="lazy" decoding="async" alt="PalmVani store screen: read your palm with AI, in Hindi or English."></figure>
+          <figure><img src="/assets/pv-shot-2.webp" width="540" height="960" loading="lazy" decoding="async" alt="PalmVani store screen."></figure>
+          <figure><img src="/assets/pv-shot-3.webp" width="540" height="960" loading="lazy" decoding="async" alt="PalmVani store screen."></figure>
+          <figure><img src="/assets/pv-shot-4.webp" width="540" height="960" loading="lazy" decoding="async" alt="PalmVani store screen."></figure>
         </div>
         <figcaption class="note">PalmVani's Play Store screens. Readings are for entertainment and never predict health or lifespan.</figcaption>
       </figure>
